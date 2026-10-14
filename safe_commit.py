@@ -53,7 +53,9 @@ def chain_is_green() -> tuple[bool, str]:
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("-m", "--message", action="append", required=True)
+    ap.add_argument("--msg-file", default="",
+                    help="从文件读取提交信息（避免 shell 引号问题）")
+    ap.add_argument("-m", "--message", action="append", default=[])
     ap.add_argument("--allow-guard-fail", action="store_true")
     ap.add_argument("--require-green-chain", action="store_true",
                     help="门槛链有失败项时拒绝提交（读 v2/checks_result.json）")
@@ -72,6 +74,12 @@ def main() -> int:
             return 1
 
     cmd = [GIT, "-c", "core.quotepath=false", "commit", "-q"]
+    if args.msg_file:
+        with open(args.msg_file, encoding="utf-8") as fh:
+            args.message = [fh.read().strip()]
+    if not args.message:
+        print("[安全提交] 需要 -m 或 --msg-file 提供提交信息")
+        return 2
     for m in args.message:
         cmd += ["-m", m]
     rc2, out2 = run(cmd) if os.name != "nt" else run(cmd)

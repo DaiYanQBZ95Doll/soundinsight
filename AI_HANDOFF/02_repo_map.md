@@ -1,6 +1,6 @@
 # 文件地图（由 make_ai_handoff.py 自动生成，勿手改）
 
-> 生成时间：2026-10-14 22:55；共 813 个条目；体积单位 KB/MB。
+> 生成时间：2026-10-14 23:10；共 823 个条目；体积单位 KB/MB。
 
 ## 提交物（5 项，44.3 MB）
 
@@ -62,7 +62,7 @@
 | `confidence_tiered.md` | 0.7 KB | 三星补漏置信度分层与中置信剔除记录 |
 | `significance_test.md` | 0.6 KB | Welch t 检验（p=0.000932） |
 
-## 过程与交接文档（153 项，4.9 MB）
+## 过程与交接文档（154 项，4.9 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -98,7 +98,7 @@
 | `docs/gold_set/s5_clean_probe.csv` | 43.6 KB |  |
 | `docs/gold_set/xcat_mini.csv` | 40.9 KB |  |
 | `docs/final_project_review_and_execution_plan.md` | 36.3 KB |  |
-| `docs/demo_uptime_log.md` | 30.3 KB |  |
+| `docs/demo_uptime_log.md` | 30.6 KB |  |
 | `docs/retrospective_and_reflection.md` | 27.9 KB |  |
 | `docs/gold_set/answer_sheet_s5_control.md` | 25.1 KB |  |
 | `docs/three_stage_comparison.md` | 21.9 KB |  |
@@ -136,6 +136,7 @@
 | `docs/bus/round-03/dsh-audit-request.md` | 8.5 KB |  |
 | `docs/legacy_materials_notice.md` | 8.3 KB |  |
 | `docs/thesis/01_标注手册.md` | 8.2 KB |  |
+| `docs/thesis/04_开题报告骨架.md` | 8.2 KB |  |
 | `docs/N2_narrative_final.md` | 8.1 KB |  |
 | `docs/decision_queue.md` | 8.1 KB |  |
 | `docs/N1_narrative_mainline.md` | 8.0 KB |  |
@@ -175,6 +176,7 @@
 | `docs/p0_preregistration.md` | 4.1 KB |  |
 | `docs/repo_hygiene_scan.md` | 4.1 KB |  |
 | `docs/bus/round-02/s5_receipt_evidence.md` | 4.1 KB |  |
+| `docs/thesis/OVERNIGHT_LOG.md` | 3.8 KB |  |
 | `docs/gold_set/clean_pool_disc_items.csv` | 3.6 KB |  |
 | `docs/dataset_audit.md` | 3.5 KB | 数据集字段考古 |
 | `docs/M8a_submission_precheck.md` | 3.5 KB |  |
@@ -205,7 +207,6 @@
 | `docs/bus/rulings.md` | 2.0 KB |  |
 | `docs/outside_gate_fp.md` | 2.0 KB |  |
 | `docs/w11_data_efficiency.md` | 1.9 KB |  |
-| `docs/thesis/OVERNIGHT_LOG.md` | 1.9 KB |  |
 | `docs/gold_set/agreement_report.md` | 1.8 KB |  |
 | `docs/s2c_true_holdout.md` | 1.8 KB |  |
 | `docs/inscope_reeval.md` | 1.5 KB |  |
@@ -356,7 +357,7 @@
 | `_coldstart_test/sample_reviews_100.csv` | 37.9 KB |  |
 | `agent_test_input.csv` | 27.9 KB |  |
 
-## 代码（268 项，1.4 MB）
+## 代码（270 项，1.4 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -437,6 +438,7 @@
 | `learning_curve.py` | 6.8 KB |  |
 | `s2_generation_audit.py` | 6.7 KB |  |
 | `thesis_eval.py` | 6.7 KB |  |
+| `exp_human_ci.py` | 6.7 KB |  |
 | `make_xcat_mini.py` | 6.7 KB |  |
 | `diagnose_treble.py` | 6.6 KB |  |
 | `fetch_electronics.py` | 6.5 KB |  |
@@ -626,6 +628,7 @@
 | `打包提交包.bat` | 0.4 KB | 双击执行最终打包与自检 |
 | `v2/exp_mhard_config.json` | 0.3 KB |  |
 | `v2/exp_mbase_config.json` | 0.3 KB |  |
+| `v2/exp_b3roberta_config.json` | 0.2 KB |  |
 | `v2/exp_b2svc_config.json` | 0.1 KB |  |
 | `v2/exp_b2lr_config.json` | 0.1 KB |  |
 
@@ -696,7 +699,7 @@
 | `multi_label_model/` | 256.1 MB | 冻结的多标签归因模型权重（约 256MB），不入 git |
 | `sound_model/` | 256.1 MB | 冻结的二分类模型权重（约 256MB），不入 git |
 
-## 其他（194 项，60.7 MB）
+## 其他（201 项，60.8 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -728,6 +731,8 @@
 | `v2/gold_set_key.json` | 39.3 KB |  |
 | `v2/exp_mhard_test.json` | 39.1 KB |  |
 | `v2/exp_mhard_val.json` | 39.0 KB |  |
+| `v2/exp_b3roberta_test.json` | 38.9 KB |  |
+| `v2/exp_b3roberta_val.json` | 38.8 KB |  |
 | `v2/exp_mbase_test.json` | 38.6 KB |  |
 | `v2/exp_mbase_val.json` | 38.6 KB |  |
 | `v2/exp_b2svc_test.json` | 37.4 KB |  |
@@ -744,9 +749,12 @@
 | `v2/exp_b4llm_fewshot5_test.json` | 17.2 KB |  |
 | `v2/exp_b4llm_zeroshot_test.json` | 17.2 KB |  |
 | `v2/retest_ids.json` | 16.5 KB |  |
+| `v2/exp_transfer_fewshot100_sp_test.json` | 12.8 KB |  |
 | `v2/exp_transfer_fewshot300_sp_test.json` | 12.6 KB |  |
 | `v2/exp_transfer_zeroshot_sp_test.json` | 12.5 KB |  |
+| `v2/exp_transfer_scratch600_sp_test.json` | 12.1 KB |  |
 | `v2/exp_transfer_scratch300_sp_test.json` | 11.9 KB |  |
+| `v2/exp_transfer_scratch100_sp_test.json` | 11.9 KB |  |
 | `v2/s6_preregistration.json` | 10.6 KB |  |
 | `v2/w4_estimate.json` | 9.4 KB |  |
 | `v2/s2_membership.json` | 8.3 KB |  |
@@ -777,6 +785,7 @@
 | `LICENSE` | 2.6 KB |  |
 | `v2/xcat_mini_ids.json` | 2.6 KB |  |
 | `v2/scoped_estimates.json` | 2.6 KB |  |
+| `v2/exp_human_ci.json` | 2.5 KB |  |
 | `v2/recheck_ids.json` | 2.5 KB |  |
 | `v2/coldstart_report.json` | 2.5 KB |  |
 | `v2/m3_m8a_precheck.json` | 2.3 KB |  |
@@ -792,6 +801,7 @@
 | `w13_keyword_miss_rate.json` | 1.8 KB |  |
 | `v2/realworld_eval_split.json` | 1.7 KB |  |
 | `v2/submission_archive.json` | 1.6 KB |  |
+| `v2/exp_a3_multilabel.json` | 1.6 KB |  |
 | `v2/w7_calibration.md` | 1.5 KB |  |
 | `v2/w5_final.md` | 1.5 KB |  |
 | `.gitignore` | 1.5 KB |  |
