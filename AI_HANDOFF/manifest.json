@@ -1,14 +1,14 @@
 {
- "generated": "2026-10-14 22:41",
+ "generated": "2026-10-14 22:55",
  "root": "C:\\deepseek-harness-master\\soundinsight",
- "count": 800,
+ "count": 813,
  "entries": [
   {
    "path": ".chain.lock",
    "category": "其他",
    "size_bytes": 33,
    "purpose": "",
-   "sha256_16": "cffce23a5ee3738cc3cf2a127cc1442c3bff0f6f0b51b7a1ee0124eaa8d8747f"
+   "sha256_16": "0752e06842bceaff4378209ffbc856adbb607d9ce8324b6081e4e642646c5be9"
   },
   {
    "path": ".gitignore",
@@ -683,6 +683,13 @@
    "sha256_16": "358053dcc6cd64182b5d0ab6f07cce656a8d5a08c5d1e039081d4d24d2795e95"
   },
   {
+   "path": "exp_a3_multilabel.py",
+   "category": "代码",
+   "size_bytes": 7090,
+   "purpose": "",
+   "sha256_16": "9d2e3290128540d890212f376ec22a4b9648f767a80eb38abc5c75ed7c5b15fc"
+  },
+  {
    "path": "exp_a4_triage.py",
    "category": "代码",
    "size_bytes": 3693,
@@ -704,11 +711,25 @@
    "sha256_16": "0443453786d3014b227d89f1fbea2ec877165794c075666a73b9739b206f90fa"
   },
   {
+   "path": "exp_b3_bigger.py",
+   "category": "代码",
+   "size_bytes": 4851,
+   "purpose": "",
+   "sha256_16": "e5122948be3b5514851dd0489ba1caeb665d213845e9460fff98ce2515eef261"
+  },
+  {
+   "path": "exp_b4_llm.py",
+   "category": "代码",
+   "size_bytes": 7870,
+   "purpose": "",
+   "sha256_16": "eab0dba1b897b1b8369752ceb208ed554ac7299b9c4f8d840fb52432e2322c2a"
+  },
+  {
    "path": "exp_cv.py",
    "category": "代码",
-   "size_bytes": 6390,
+   "size_bytes": 7951,
    "purpose": "",
-   "sha256_16": "bfd2df3c2a0059aed02a38644b7931c3ff2cb654dba1d3c8f457bf1a19f2a1de"
+   "sha256_16": "0cb0527a2817407554bf4f5a675eeb523bdb4dbc922bd66e5b516e6bbeb077bb"
   },
   {
    "path": "exp_cv_compare.py",
@@ -867,9 +888,9 @@
   {
    "path": "hashes.txt",
    "category": "其他",
-   "size_bytes": 2163,
+   "size_bytes": 2164,
    "purpose": "",
-   "sha256_16": "21ea52630ae0b9c47365b838d0bc4a1ca349678f720cb5c732ba26ba95c7a8a3"
+   "sha256_16": "75491776a056e67f9e0eb8aff68fe543dee527d2624f3342348cc203f709291b"
   },
   {
    "path": "human_review_50.csv",
@@ -1520,7 +1541,7 @@
    "category": "验证报告",
    "size_bytes": 15512,
    "purpose": "数字一致性审计结果（含官方模板格式对照节）",
-   "sha256_16": "6c307f84da1a07d90a4dbdacb68ad1fe572007cbeefb77b3ff1253f6261170f9"
+   "sha256_16": "7fe60cd9d88b1544c78201009635ff36f083b9a08a0b0abde5dca59beed4682a"
   },
   {
    "path": "outside_gate_fp.py",
@@ -1528,6 +1549,13 @@
    "size_bytes": 9153,
    "purpose": "",
    "sha256_16": "9e814439767d0f68b358ffc0966066a01e17c4c67a54340ad7608c6c95d32fdd"
+  },
+  {
+   "path": "overnight_queue.py",
+   "category": "代码",
+   "size_bytes": 3319,
+   "purpose": "",
+   "sha256_16": "ce457afda548b49036ad20d4aa7e4772e953b36fe83ac55bbe9ed26069b7cbc6"
   },
   {
    "path": "p0_measure.py",
@@ -2687,16 +2715,16 @@
   {
    "path": "更新世界的锋芒_SoundInsight_其他材料.zip",
    "category": "提交物",
-   "size_bytes": 1676662,
+   "size_bytes": 1676625,
    "purpose": "",
-   "sha256_16": "0d150dbe2c629e96fd40f0e2ff7e945d71b6a4fcd3feb0d2945f5fa15eb9d126"
+   "sha256_16": "1b8104498de8e4db234f8019e3e8f5e4ae9613afb5df9d30239673bed056d428"
   },
   {
    "path": "更新世界的锋芒_SoundInsight_决赛入围定稿作品.docx",
    "category": "其他",
    "size_bytes": 50886,
    "purpose": "",
-   "sha256_16": "930234e2ac95522497453798827c3adfb2ceea319525b7606218d5a45de26711"
+   "sha256_16": "ab37bf338112aa402aecb4ec80ceaedcf3f0bd3fa82802d8535fa8099d9dff10"
   },
   {
    "path": "更新世界的锋芒_SoundInsight_复赛作品.docx",
@@ -2897,9 +2925,9 @@
   {
    "path": "docs/PAUSE_SNAPSHOT.md",
    "category": "过程与交接文档",
-   "size_bytes": 5283,
+   "size_bytes": 5284,
    "purpose": "",
-   "sha256_16": "e36423c08b357304f4f0f029f4ba64a326d3e9d461d5c3f9e2425848faa0122b"
+   "sha256_16": "29615266f6189c080812c8944c54f926854e9d72bb90fb914e408cbdec7f9b60"
   },
   {
    "path": "docs/POSTMORTEM.md",
@@ -2911,9 +2939,9 @@
   {
    "path": "docs/REVIEWER_BRIEF.md",
    "category": "过程与交接文档",
-   "size_bytes": 15192,
+   "size_bytes": 15193,
    "purpose": "",
-   "sha256_16": "d41595d74b1e9e8eba0c30f511a05cefddc7c3a25f8243b764bdaf19c80a0212"
+   "sha256_16": "b7fb4b142f82adb9f60bb83f3f037b8da9f10a5ce4e53493a2ecdf91f43def12"
   },
   {
    "path": "docs/SUBMISSION_CHECKLIST.md",
@@ -3016,9 +3044,9 @@
   {
    "path": "docs/demo_uptime_log.md",
    "category": "过程与交接文档",
-   "size_bytes": 30800,
+   "size_bytes": 31055,
    "purpose": "",
-   "sha256_16": "947bf8e1a7f38f8c80f2dd9dc683a0cef9ec130525d8fac9675f98f367525e21"
+   "sha256_16": "11f59fa3d6083ebbe158d5688da24071d877ecaa7ece1cc35b1324c3793dbe32"
   },
   {
    "path": "docs/difficulty_stratification.md",
@@ -3240,9 +3268,9 @@
   {
    "path": "docs/repo_hygiene_scan.md",
    "category": "过程与交接文档",
-   "size_bytes": 4184,
+   "size_bytes": 4195,
    "purpose": "",
-   "sha256_16": "1f6015fe44d1b35fd55b52712b2491da1f671d4d4237caa719f97da52cb1be25"
+   "sha256_16": "39acd5457f2830419a4f1f7bd6621ea795812f31f4c6f8c8ab87f9963e930ba0"
   },
   {
    "path": "docs/retrospective_and_reflection.md",
@@ -3431,7 +3459,7 @@
    "category": "过程与交接文档",
    "size_bytes": 6042,
    "purpose": "",
-   "sha256_16": "f844f90c810d4b4a4fad94b6708f5227c91908f4b9db3e7a433bddbea76760c8"
+   "sha256_16": "e8ffdbe93fec9610bfea5f16d2769eeb4ae832298ac885ed408f80c97b164650"
   },
   {
    "path": "docs/bus/README.md",
@@ -3821,16 +3849,30 @@
   {
    "path": "docs/thesis/02_实验方案.md",
    "category": "过程与交接文档",
-   "size_bytes": 17515,
+   "size_bytes": 19513,
    "purpose": "",
-   "sha256_16": "a768fd2ac5b7b3592720ef1bd7396ff0a9d8e8e58bd940c07cea946c1a1b2725"
+   "sha256_16": "80023ffbea95a7ef7ea614cf256b64db259526f53ba15baf276897514a91b5fe"
+  },
+  {
+   "path": "docs/thesis/03_LLM冻结记录.md",
+   "category": "过程与交接文档",
+   "size_bytes": 2806,
+   "purpose": "",
+   "sha256_16": "538902234f3bd76168c542cd2d60b8311f2d23780d56c49c8eaa96fca5cfedc0"
+  },
+  {
+   "path": "docs/thesis/OVERNIGHT_LOG.md",
+   "category": "过程与交接文档",
+   "size_bytes": 1904,
+   "purpose": "",
+   "sha256_16": "3e9956ffe8e432502bf066575779ebbc81f1835a66c1abad13a4d87ec343f914"
   },
   {
    "path": "docs/thesis/tables/exp_results.md",
    "category": "过程与交接文档",
-   "size_bytes": 977,
+   "size_bytes": 1215,
    "purpose": "",
-   "sha256_16": "3fb65232cbdff39ef19402647860b469b363c6b98c3fd86639396d737bc9d244"
+   "sha256_16": "0f482f89531081933740194ef52095901403e5a087dde062661f599017f97799"
   },
   {
    "path": "docs/thesis/tables/human_caliber.md",
@@ -4068,7 +4110,7 @@
    "category": "其他",
    "size_bytes": 90,
    "purpose": "",
-   "sha256_16": "4b9acae6e805b33fd2751187bd1a819012fd63c1c198c6eb595eaabb72f63764"
+   "sha256_16": "604e1fda01416b7705b493fb298ccddea136da7a1ddef8963ebbf6ded0a71603"
   },
   {
    "path": "v2/clean_alert_rate.json",
@@ -4163,6 +4205,20 @@
   },
   {
    "path": "v2/cv_m_summary.json",
+   "category": "其他",
+   "size_bytes": 180,
+   "purpose": "",
+   "sha256_16": "2103f6eba7321a00377c60da8a45f5bb0429df2920ec8303d2cf4e672daa772f"
+  },
+  {
+   "path": "v2/cv_mhard_oof.json",
+   "category": "其他",
+   "size_bytes": 395490,
+   "purpose": "",
+   "sha256_16": "58f7e1ce6674b99c86ad553dd7db9f90511ecb323f9673bce5b6b694324c8133"
+  },
+  {
+   "path": "v2/cv_mhard_summary.json",
    "category": "其他",
    "size_bytes": 180,
    "purpose": "",
@@ -4286,6 +4342,41 @@
    "size_bytes": 38216,
    "purpose": "",
    "sha256_16": "0ad73c269ddad15b5207bd2776633109f9340928770adf842d1bd3aafb0e65d0"
+  },
+  {
+   "path": "v2/exp_b4llm_fewshot5_test.json",
+   "category": "其他",
+   "size_bytes": 17571,
+   "purpose": "",
+   "sha256_16": "f4fa61a7870ad1793feb86860eb6e1a38d4c248a0186837479da1ced930170a7"
+  },
+  {
+   "path": "v2/exp_b4llm_fewshot5_test_metrics.json",
+   "category": "其他",
+   "size_bytes": 474,
+   "purpose": "",
+   "sha256_16": "6a61a96da182a7c1cc6e7960e49e4ac0f6910a393f38903d984e156af4489b3d"
+  },
+  {
+   "path": "v2/exp_b4llm_stats.json",
+   "category": "其他",
+   "size_bytes": 414,
+   "purpose": "",
+   "sha256_16": "6dea4e5b094680600df8e2f97278a9d74172a810034bc68791d85c40a902814f"
+  },
+  {
+   "path": "v2/exp_b4llm_zeroshot_test.json",
+   "category": "其他",
+   "size_bytes": 17571,
+   "purpose": "",
+   "sha256_16": "3b97928f485e39a05ed8b066478190b043f506b87eb3c9ea343341faa0808ac1"
+  },
+  {
+   "path": "v2/exp_b4llm_zeroshot_test_metrics.json",
+   "category": "其他",
+   "size_bytes": 461,
+   "purpose": "",
+   "sha256_16": "05c412a3c53d0912038f7afc0af9e7bdb91c9d45dcaf680b2faec36bf2e27cc5"
   },
   {
    "path": "v2/exp_cv_compare.json",

@@ -1,6 +1,6 @@
 # 文件地图（由 make_ai_handoff.py 自动生成，勿手改）
 
-> 生成时间：2026-10-14 22:41；共 800 个条目；体积单位 KB/MB。
+> 生成时间：2026-10-14 22:55；共 813 个条目；体积单位 KB/MB。
 
 ## 提交物（5 项，44.3 MB）
 
@@ -62,7 +62,7 @@
 | `confidence_tiered.md` | 0.7 KB | 三星补漏置信度分层与中置信剔除记录 |
 | `significance_test.md` | 0.6 KB | Welch t 检验（p=0.000932） |
 
-## 过程与交接文档（151 项，4.9 MB）
+## 过程与交接文档（153 项，4.9 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -98,7 +98,7 @@
 | `docs/gold_set/s5_clean_probe.csv` | 43.6 KB |  |
 | `docs/gold_set/xcat_mini.csv` | 40.9 KB |  |
 | `docs/final_project_review_and_execution_plan.md` | 36.3 KB |  |
-| `docs/demo_uptime_log.md` | 30.1 KB |  |
+| `docs/demo_uptime_log.md` | 30.3 KB |  |
 | `docs/retrospective_and_reflection.md` | 27.9 KB |  |
 | `docs/gold_set/answer_sheet_s5_control.md` | 25.1 KB |  |
 | `docs/three_stage_comparison.md` | 21.9 KB |  |
@@ -108,9 +108,9 @@
 | `docs/v2_acceptance_benchmark.md` | 20.4 KB |  |
 | `docs/D13_seal_declaration.md` | 20.1 KB | D13 封包声明（提交技术质检终审） |
 | `docs/final_review_and_execution_plan.md` | 19.9 KB |  |
+| `docs/thesis/02_实验方案.md` | 19.1 KB |  |
 | `docs/gold_set/gold_standard_findings.md` | 18.1 KB |  |
 | `docs/overnight_summary.md` | 17.3 KB |  |
-| `docs/thesis/02_实验方案.md` | 17.1 KB |  |
 | `docs/bus/round-01/dsh.md` | 16.0 KB |  |
 | `docs/REVIEWER_BRIEF.md` | 14.8 KB |  |
 | `docs/reassessment_after_credential.md` | 14.6 KB |  |
@@ -173,8 +173,8 @@
 | `docs/SUBMISSION_CHECKLIST.md` | 4.2 KB |  |
 | `docs/e2_erratum.md` | 4.2 KB |  |
 | `docs/p0_preregistration.md` | 4.1 KB |  |
-| `docs/bus/round-02/s5_receipt_evidence.md` | 4.1 KB |  |
 | `docs/repo_hygiene_scan.md` | 4.1 KB |  |
+| `docs/bus/round-02/s5_receipt_evidence.md` | 4.1 KB |  |
 | `docs/gold_set/clean_pool_disc_items.csv` | 3.6 KB |  |
 | `docs/dataset_audit.md` | 3.5 KB | 数据集字段考古 |
 | `docs/M8a_submission_precheck.md` | 3.5 KB |  |
@@ -191,6 +191,7 @@
 | `docs/drift_plan.md` | 2.8 KB | 数据漂移监控方案 |
 | `docs/review_coverage_table.md` | 2.8 KB |  |
 | `docs/w17_confidence_actions.md` | 2.8 KB |  |
+| `docs/thesis/03_LLM冻结记录.md` | 2.7 KB |  |
 | `docs/SUBMISSION_READINESS.md` | 2.7 KB |  |
 | `AI_INDUCTION_REDLINE.md` | 2.7 KB |  |
 | `docs/p1_preregistration.md` | 2.7 KB |  |
@@ -204,14 +205,15 @@
 | `docs/bus/rulings.md` | 2.0 KB |  |
 | `docs/outside_gate_fp.md` | 2.0 KB |  |
 | `docs/w11_data_efficiency.md` | 1.9 KB |  |
+| `docs/thesis/OVERNIGHT_LOG.md` | 1.9 KB |  |
 | `docs/gold_set/agreement_report.md` | 1.8 KB |  |
 | `docs/s2c_true_holdout.md` | 1.8 KB |  |
 | `docs/inscope_reeval.md` | 1.5 KB |  |
 | `docs/realworld_eval.md` | 1.4 KB |  |
 | `docs/bus/TEMPLATE.md` | 1.2 KB |  |
+| `docs/thesis/tables/exp_results.md` | 1.2 KB |  |
 | `docs/gold_set/human_rulings_kimi.md` | 1.2 KB |  |
 | `docs/bus/availability.json` | 1.1 KB |  |
-| `docs/thesis/tables/exp_results.md` | 1.0 KB |  |
 | `docs/coldstart_test.md` | 0.9 KB |  |
 | `docs/gold_set/human_rulings_qwen.md` | 0.9 KB |  |
 | `docs/thesis/tables/human_caliber.md` | 0.8 KB |  |
@@ -354,7 +356,7 @@
 | `_coldstart_test/sample_reviews_100.csv` | 37.9 KB |  |
 | `agent_test_input.csv` | 27.9 KB |  |
 
-## 代码（264 项，1.4 MB）
+## 代码（268 项，1.4 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -410,7 +412,9 @@
 | `score_attribution.py` | 7.9 KB |  |
 | `train_scope_model.py` | 7.8 KB |  |
 | `train_sound_model.py` | 7.8 KB |  |
+| `exp_cv.py` | 7.8 KB |  |
 | `v2_w5_final.py` | 7.7 KB |  |
+| `exp_b4_llm.py` | 7.7 KB |  |
 | `make_faststart.py` | 7.6 KB |  |
 | `md_to_pdf.py` | 7.6 KB | 主文档 Markdown → PDF（内嵌中文字体） |
 | `s1_filing.py` | 7.5 KB |  |
@@ -428,6 +432,7 @@
 | `make_gold_set.py` | 7.0 KB |  |
 | `v2_w6_split.py` | 7.0 KB |  |
 | `make_recheck_sheet.py` | 7.0 KB |  |
+| `exp_a3_multilabel.py` | 6.9 KB |  |
 | `final_readiness.py` | 6.9 KB |  |
 | `learning_curve.py` | 6.8 KB |  |
 | `s2_generation_audit.py` | 6.7 KB |  |
@@ -444,7 +449,6 @@
 | `v2_w4_estimate.py` | 6.3 KB |  |
 | `cross_model_review.py` | 6.3 KB |  |
 | `p1_label_corpus.py` | 6.3 KB |  |
-| `exp_cv.py` | 6.2 KB |  |
 | `difficulty_stratification.py` | 6.1 KB |  |
 | `recover_meta_fields.py` | 6.0 KB |  |
 | `v2_w1_hybrid_select.py` | 6.0 KB |  |
@@ -471,6 +475,7 @@
 | `fair_pool_compare.py` | 4.9 KB |  |
 | `fix_ppt_threshold.py` | 4.8 KB |  |
 | `check_generation_consistency.py` | 4.8 KB |  |
+| `exp_b3_bigger.py` | 4.7 KB |  |
 | `eval_v5.py` | 4.7 KB |  |
 | `xcat_train.py` | 4.7 KB |  |
 | `make_video_assets.py` | 4.6 KB |  |
@@ -523,6 +528,7 @@
 | `_coldstart_test/download_models.py` | 3.4 KB |  |
 | `v2_register_cv.py` | 3.3 KB |  |
 | `finalize_curve.py` | 3.3 KB |  |
+| `overnight_queue.py` | 3.2 KB |  |
 | `score_bias_probe.py` | 3.2 KB |  |
 | `purge_leaked_objects.py` | 3.2 KB |  |
 | `check_demo_alive.py` | 3.1 KB |  |
@@ -690,7 +696,7 @@
 | `multi_label_model/` | 256.1 MB | 冻结的多标签归因模型权重（约 256MB），不入 git |
 | `sound_model/` | 256.1 MB | 冻结的二分类模型权重（约 256MB），不入 git |
 
-## 其他（187 项，60.2 MB）
+## 其他（194 项，60.7 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -701,6 +707,7 @@
 | `v2/scope_rows.jsonl` | 664.8 KB |  |
 | `v2/p0_val_notes.jsonl` | 403.6 KB |  |
 | `v2/cv_m_oof.json` | 386.2 KB |  |
+| `v2/cv_mhard_oof.json` | 386.2 KB |  |
 | `v2/cv_b2_oof.json` | 367.4 KB |  |
 | `v2/review_treble.jsonl` | 294.2 KB |  |
 | `v2/transfer_categories.json` | 258.0 KB |  |
@@ -734,6 +741,8 @@
 | `v2/attribution_notes.jsonl` | 26.9 KB |  |
 | `v2/exp_b1_test.json` | 19.0 KB |  |
 | `v2/exp_b1_val.json` | 18.9 KB |  |
+| `v2/exp_b4llm_fewshot5_test.json` | 17.2 KB |  |
+| `v2/exp_b4llm_zeroshot_test.json` | 17.2 KB |  |
 | `v2/retest_ids.json` | 16.5 KB |  |
 | `v2/exp_transfer_fewshot300_sp_test.json` | 12.6 KB |  |
 | `v2/exp_transfer_zeroshot_sp_test.json` | 12.5 KB |  |
@@ -836,12 +845,15 @@
 | `v2/exp_mbase_test_metrics.json` | 0.5 KB |  |
 | `difficulty_stratification.json` | 0.5 KB |  |
 | `v2/exp_b1_test_metrics.json` | 0.5 KB |  |
+| `v2/exp_b4llm_fewshot5_test_metrics.json` | 0.5 KB |  |
 | `v2/exp_b2lr_test_metrics.json` | 0.5 KB |  |
+| `v2/exp_b4llm_zeroshot_test_metrics.json` | 0.5 KB |  |
 | `v2/attribution_llm_coverage.json` | 0.4 KB |  |
 | `v2/xcat_accept_scored.json` | 0.4 KB |  |
 | `v2/exp_label_sensitivity.json` | 0.4 KB |  |
 | `per_class_thresholds_probe.json` | 0.4 KB |  |
 | `v2/exp_undersample.json` | 0.4 KB |  |
+| `v2/exp_b4llm_stats.json` | 0.4 KB |  |
 | `v2/exp_a1_gate.json` | 0.4 KB |  |
 | `w11_data_efficiency.json` | 0.4 KB |  |
 | `v2/vocab_test_scored.json` | 0.4 KB |  |
@@ -867,6 +879,7 @@
 | `v2/review_longtext_summary.json` | 0.2 KB |  |
 | `v2/review_s6_summary.json` | 0.2 KB |  |
 | `v2/cv_m_summary.json` | 0.2 KB |  |
+| `v2/cv_mhard_summary.json` | 0.2 KB |  |
 | `v2/cv_b2_summary.json` | 0.2 KB |  |
 | `v2/pipeline_summary.json` | 0.2 KB |  |
 | `v2/exp_a5_calibration.json` | 0.2 KB |  |

@@ -26,6 +26,28 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 import numpy as np  # noqa: E402
 
 
+def load_hard_negatives():
+    """P1 标注中 sound_complaint=0 且属功能故障/弱褒奖的条目（用作硬负例）。"""
+    import json as _json
+    p = os.path.join(HERE, "v2", "p1_labels.jsonl")
+    idx = set()
+    if not os.path.isfile(p):
+        return idx
+    for line in open(p, encoding="utf-8", errors="replace"):
+        try:
+            r = _json.loads(line)
+        except ValueError:
+            continue
+        if str(r.get("sound_complaint")) != "0":
+            continue
+        if any(k in str(r.get("types") or "") for k in ("功能故障", "弱褒奖", "无抱怨")):
+            try:
+                idx.add(int(r["row_index"]))
+            except (KeyError, ValueError):
+                pass
+    return idx
+
+
 def folds_of(pool, k, seed=42):
     """按内容哈希排序后轮流分折（与行序无关，可复现）。"""
     order = sorted(pool, key=lambda i: hashlib.sha1(f"cv{seed}:{i}".encode()).hexdigest())
@@ -36,6 +58,8 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--method", choices=["b2", "m"], required=True)
     ap.add_argument("--folds", type=int, default=5)
+    ap.add_argument("--variant", choices=["hard", "base"], default="hard",
+                    help="m 方法的训练变体：hard＝含硬负例；base＝不含")
     ap.add_argument("--epochs", type=int, default=3)
     a = ap.parse_args()
 
@@ -65,6 +89,16 @@ def main() -> int:
             clf.fit(Xtr, ytr)
             p = clf.predict_proba(Xte)[:, 1]
         else:
+            if a.variant == "hard":
+                try:
+                    _hard = load_hard_negatives()
+                    _extra = [i for i in sorted(_hard)
+                              if labels.get(i) == 0 and i not in set(test_idx)]
+                    train_idx = train_idx + _extra
+                    ytr = np.array([labels[i] for i in train_idx])
+                    print(f"    （含硬负例 {len(_extra)} 条）")
+                except Exception as _e:  # noqa: BLE001
+                    print(f"    （硬负例注入失败：{type(_e).__name__}，按 base 处理）")
             import torch
             from transformers import (DistilBertForSequenceClassification,
                                       DistilBertTokenizer)
@@ -103,7 +137,7 @@ def main() -> int:
             oof[str(i)] = float(q)
         print(f"  折 {f}/{a.folds} 完成（{len(test_idx)} 条）｜累计 {time.time()-t0:.0f}s")
 
-    json.dump(oof, open(os.path.join(HERE, "v2", f"cv_{a.method}_oof.json"), "w",
+    json.dump(oof, open(os.path.join(HERE, "v2", f"cv_{a.method}{a.variant}_oof.json"), "w",
                         encoding="utf-8"))
     # 在 OOF 预测上算整体指标（与留出集同一套口径）
     y = [labels[int(i)] for i in oof]
@@ -116,12 +150,12 @@ def main() -> int:
     F1 = 2 * P * R / (P + R) if P + R else 0.0
     print(f"\n[CV-OOF 整体] n={len(y):,}｜正例 {sum(y)}｜P {P*100:.1f}%｜R {R*100:.1f}%"
           f"｜F1 {F1*100:.1f}%｜TP{tp}/FP{fp}/FN{fn}")
-    json.dump({"method": a.method, "folds": a.folds, "n": len(y), "pos": int(sum(y)),
+    json.dump({"method": a.method, "variant": a.variant, "folds": a.folds, "n": len(y), "pos": int(sum(y)),
                "P": round(P, 4), "R": round(R, 4), "F1": round(F1, 4),
                "tp": tp, "fp": fp, "fn": fn, "seconds": round(time.time() - t0, 1)},
-              open(os.path.join(HERE, "v2", f"cv_{a.method}_summary.json"), "w",
+              open(os.path.join(HERE, "v2", f"cv_{a.method}{a.variant}_summary.json"), "w",
                    encoding="utf-8"), ensure_ascii=False, indent=2)
-    print(f"  [写出] v2/cv_{a.method}_oof.json、cv_{a.method}_summary.json")
+    print(f"  [写出] v2/cv_{a.method}{a.variant}_oof.json、cv_{a.method}{a.variant}_summary.json")
     return 0
 
 

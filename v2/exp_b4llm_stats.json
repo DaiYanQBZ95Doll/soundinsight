@@ -1,0 +1,15 @@
+{
+  "model_requested": "deepseek-chat",
+  "model_returned": [
+    "deepseek-flash"
+  ],
+  "calls_ok": 86,
+  "calls_failed": 0,
+  "prompt_tokens": 386829,
+  "completion_tokens": 40609,
+  "batch": 30,
+  "workers": 4,
+  "split": "test",
+  "prompt_source": "p1_label_corpus.py 的 SYS（与 P1 语料标注完全一致）",
+  "note": "与 P1 标注同源 → 评测存在循环性，论文中须声明"
+}
