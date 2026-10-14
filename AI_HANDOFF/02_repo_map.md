@@ -1,6 +1,6 @@
 # 文件地图（由 make_ai_handoff.py 自动生成，勿手改）
 
-> 生成时间：2026-10-14 22:26；共 794 个条目；体积单位 KB/MB。
+> 生成时间：2026-10-14 22:41；共 800 个条目；体积单位 KB/MB。
 
 ## 提交物（5 项，44.3 MB）
 
@@ -98,7 +98,7 @@
 | `docs/gold_set/s5_clean_probe.csv` | 43.6 KB |  |
 | `docs/gold_set/xcat_mini.csv` | 40.9 KB |  |
 | `docs/final_project_review_and_execution_plan.md` | 36.3 KB |  |
-| `docs/demo_uptime_log.md` | 29.8 KB |  |
+| `docs/demo_uptime_log.md` | 30.1 KB |  |
 | `docs/retrospective_and_reflection.md` | 27.9 KB |  |
 | `docs/gold_set/answer_sheet_s5_control.md` | 25.1 KB |  |
 | `docs/three_stage_comparison.md` | 21.9 KB |  |
@@ -110,9 +110,9 @@
 | `docs/final_review_and_execution_plan.md` | 19.9 KB |  |
 | `docs/gold_set/gold_standard_findings.md` | 18.1 KB |  |
 | `docs/overnight_summary.md` | 17.3 KB |  |
+| `docs/thesis/02_实验方案.md` | 17.1 KB |  |
 | `docs/bus/round-01/dsh.md` | 16.0 KB |  |
 | `docs/REVIEWER_BRIEF.md` | 14.8 KB |  |
-| `docs/thesis/02_实验方案.md` | 14.8 KB |  |
 | `docs/reassessment_after_credential.md` | 14.6 KB |  |
 | `docs/bus/round-01/qwen.md` | 14.1 KB |  |
 | `docs/extrapolation_register.md` | 13.8 KB |  |
@@ -174,7 +174,7 @@
 | `docs/e2_erratum.md` | 4.2 KB |  |
 | `docs/p0_preregistration.md` | 4.1 KB |  |
 | `docs/bus/round-02/s5_receipt_evidence.md` | 4.1 KB |  |
-| `docs/repo_hygiene_scan.md` | 3.9 KB |  |
+| `docs/repo_hygiene_scan.md` | 4.1 KB |  |
 | `docs/gold_set/clean_pool_disc_items.csv` | 3.6 KB |  |
 | `docs/dataset_audit.md` | 3.5 KB | 数据集字段考古 |
 | `docs/M8a_submission_precheck.md` | 3.5 KB |  |
@@ -354,7 +354,7 @@
 | `_coldstart_test/sample_reviews_100.csv` | 37.9 KB |  |
 | `agent_test_input.csv` | 27.9 KB |  |
 
-## 代码（262 项，1.4 MB）
+## 代码（264 项，1.4 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -477,12 +477,14 @@
 | `fix_clean_alerts_notes.py` | 4.5 KB |  |
 | `v2_record_incident.py` | 4.5 KB |  |
 | `score_retest.py` | 4.5 KB |  |
+| `exp_transfer_human.py` | 4.5 KB |  |
 | `make_samples.py` | 4.4 KB |  |
 | `score_clean_alerts.py` | 4.4 KB |  |
 | `make_samples_headphone.py` | 4.4 KB |  |
 | `make_bus_index.py` | 4.4 KB |  |
 | `verify_finals_package.py` | 4.4 KB |  |
 | `check_refs_and_deps.py` | 4.4 KB |  |
+| `exp_transfer_eval.py` | 4.4 KB |  |
 | `analyze_s5.py` | 4.3 KB |  |
 | `measure_clean_disc.py` | 4.3 KB |  |
 | `exp_cv_compare.py` | 4.3 KB |  |
@@ -688,7 +690,7 @@
 | `multi_label_model/` | 256.1 MB | 冻结的多标签归因模型权重（约 256MB），不入 git |
 | `sound_model/` | 256.1 MB | 冻结的二分类模型权重（约 256MB），不入 git |
 
-## 其他（183 项，60.2 MB）
+## 其他（187 项，60.2 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -733,7 +735,9 @@
 | `v2/exp_b1_test.json` | 19.0 KB |  |
 | `v2/exp_b1_val.json` | 18.9 KB |  |
 | `v2/retest_ids.json` | 16.5 KB |  |
-| `v2/exp_transfer_hp300_sp_test.json` | 12.5 KB |  |
+| `v2/exp_transfer_fewshot300_sp_test.json` | 12.6 KB |  |
+| `v2/exp_transfer_zeroshot_sp_test.json` | 12.5 KB |  |
+| `v2/exp_transfer_scratch300_sp_test.json` | 11.9 KB |  |
 | `v2/s6_preregistration.json` | 10.6 KB |  |
 | `v2/w4_estimate.json` | 9.4 KB |  |
 | `v2/s2_membership.json` | 8.3 KB |  |
@@ -786,8 +790,10 @@
 | `v2/w2_perclass_thresholds.md` | 1.4 KB |  |
 | `v2/p0_accept_scored.json` | 1.3 KB |  |
 | `v2/s5_ids.json` | 1.3 KB |  |
+| `v2/exp_transfer_summary.json` | 1.3 KB |  |
 | `v2/p0_operating_points.json` | 1.2 KB |  |
 | `v2/disc_vs_v2_human.json` | 1.2 KB |  |
+| `v2/exp_transfer_human.json` | 1.2 KB |  |
 | `v2/disc_eval.json` | 1.1 KB |  |
 | `v2/inscope_reeval.json` | 1.1 KB |  |
 | `v2/w1_seg_threshold.json` | 1.1 KB |  |
