@@ -1,6 +1,6 @@
 # 文件地图（由 make_ai_handoff.py 自动生成，勿手改）
 
-> 生成时间：2026-10-14 22:14；共 789 个条目；体积单位 KB/MB。
+> 生成时间：2026-10-14 22:26；共 794 个条目；体积单位 KB/MB。
 
 ## 提交物（5 项，44.3 MB）
 
@@ -98,7 +98,7 @@
 | `docs/gold_set/s5_clean_probe.csv` | 43.6 KB |  |
 | `docs/gold_set/xcat_mini.csv` | 40.9 KB |  |
 | `docs/final_project_review_and_execution_plan.md` | 36.3 KB |  |
-| `docs/demo_uptime_log.md` | 29.5 KB |  |
+| `docs/demo_uptime_log.md` | 29.8 KB |  |
 | `docs/retrospective_and_reflection.md` | 27.9 KB |  |
 | `docs/gold_set/answer_sheet_s5_control.md` | 25.1 KB |  |
 | `docs/three_stage_comparison.md` | 21.9 KB |  |
@@ -112,10 +112,10 @@
 | `docs/overnight_summary.md` | 17.3 KB |  |
 | `docs/bus/round-01/dsh.md` | 16.0 KB |  |
 | `docs/REVIEWER_BRIEF.md` | 14.8 KB |  |
+| `docs/thesis/02_实验方案.md` | 14.8 KB |  |
 | `docs/reassessment_after_credential.md` | 14.6 KB |  |
 | `docs/bus/round-01/qwen.md` | 14.1 KB |  |
 | `docs/extrapolation_register.md` | 13.8 KB |  |
-| `docs/thesis/02_实验方案.md` | 13.3 KB |  |
 | `docs/file_inventory.md` | 12.8 KB | 项目文件总索引 |
 | `docs/三方探讨意见.txt` | 12.8 KB |  |
 | `docs/gold_set/human_rulings_dsh.md` | 12.6 KB |  |
@@ -354,7 +354,7 @@
 | `_coldstart_test/sample_reviews_100.csv` | 37.9 KB |  |
 | `agent_test_input.csv` | 27.9 KB |  |
 
-## 代码（261 项，1.4 MB）
+## 代码（262 项，1.4 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -485,6 +485,7 @@
 | `check_refs_and_deps.py` | 4.4 KB |  |
 | `analyze_s5.py` | 4.3 KB |  |
 | `measure_clean_disc.py` | 4.3 KB |  |
+| `exp_cv_compare.py` | 4.3 KB |  |
 | `retime_srt.py` | 4.2 KB |  |
 | `make_thesis_tables.py` | 4.2 KB |  |
 | `score_recheck_full.py` | 4.1 KB |  |
@@ -687,7 +688,7 @@
 | `multi_label_model/` | 256.1 MB | 冻结的多标签归因模型权重（约 256MB），不入 git |
 | `sound_model/` | 256.1 MB | 冻结的二分类模型权重（约 256MB），不入 git |
 
-## 其他（179 项，59.8 MB）
+## 其他（183 项，60.2 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -697,6 +698,7 @@
 | `v2/thesis_split.json` | 814.8 KB |  |
 | `v2/scope_rows.jsonl` | 664.8 KB |  |
 | `v2/p0_val_notes.jsonl` | 403.6 KB |  |
+| `v2/cv_m_oof.json` | 386.2 KB |  |
 | `v2/cv_b2_oof.json` | 367.4 KB |  |
 | `v2/review_treble.jsonl` | 294.2 KB |  |
 | `v2/transfer_categories.json` | 258.0 KB |  |
@@ -731,6 +733,7 @@
 | `v2/exp_b1_test.json` | 19.0 KB |  |
 | `v2/exp_b1_val.json` | 18.9 KB |  |
 | `v2/retest_ids.json` | 16.5 KB |  |
+| `v2/exp_transfer_hp300_sp_test.json` | 12.5 KB |  |
 | `v2/s6_preregistration.json` | 10.6 KB |  |
 | `v2/w4_estimate.json` | 9.4 KB |  |
 | `v2/s2_membership.json` | 8.3 KB |  |
@@ -812,6 +815,7 @@
 | `v2/p0_accept_v1_vs_v2.json` | 0.9 KB |  |
 | `v2/v5_indist.json` | 0.9 KB |  |
 | `v2/bias_probe_ids.json` | 0.8 KB |  |
+| `v2/exp_cv_compare.json` | 0.8 KB |  |
 | `v2/alert_precision_by_threshold.json` | 0.8 KB |  |
 | `v2/scope_summary.json` | 0.7 KB |  |
 | `v2/scope_model_eval.json` | 0.7 KB |  |
@@ -856,6 +860,7 @@
 | `v2/clean_alert_rate.json` | 0.2 KB |  |
 | `v2/review_longtext_summary.json` | 0.2 KB |  |
 | `v2/review_s6_summary.json` | 0.2 KB |  |
+| `v2/cv_m_summary.json` | 0.2 KB |  |
 | `v2/cv_b2_summary.json` | 0.2 KB |  |
 | `v2/pipeline_summary.json` | 0.2 KB |  |
 | `v2/exp_a5_calibration.json` | 0.2 KB |  |
