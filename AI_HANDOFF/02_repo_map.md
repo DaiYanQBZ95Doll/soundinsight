@@ -1,6 +1,6 @@
 # 文件地图（由 make_ai_handoff.py 自动生成，勿手改）
 
-> 生成时间：2026-10-14 21:45；共 784 个条目；体积单位 KB/MB。
+> 生成时间：2026-10-14 22:14；共 789 个条目；体积单位 KB/MB。
 
 ## 提交物（5 项，44.3 MB）
 
@@ -98,7 +98,7 @@
 | `docs/gold_set/s5_clean_probe.csv` | 43.6 KB |  |
 | `docs/gold_set/xcat_mini.csv` | 40.9 KB |  |
 | `docs/final_project_review_and_execution_plan.md` | 36.3 KB |  |
-| `docs/demo_uptime_log.md` | 29.3 KB |  |
+| `docs/demo_uptime_log.md` | 29.5 KB |  |
 | `docs/retrospective_and_reflection.md` | 27.9 KB |  |
 | `docs/gold_set/answer_sheet_s5_control.md` | 25.1 KB |  |
 | `docs/three_stage_comparison.md` | 21.9 KB |  |
@@ -174,7 +174,7 @@
 | `docs/e2_erratum.md` | 4.2 KB |  |
 | `docs/p0_preregistration.md` | 4.1 KB |  |
 | `docs/bus/round-02/s5_receipt_evidence.md` | 4.1 KB |  |
-| `docs/repo_hygiene_scan.md` | 3.7 KB |  |
+| `docs/repo_hygiene_scan.md` | 3.9 KB |  |
 | `docs/gold_set/clean_pool_disc_items.csv` | 3.6 KB |  |
 | `docs/dataset_audit.md` | 3.5 KB | 数据集字段考古 |
 | `docs/M8a_submission_precheck.md` | 3.5 KB |  |
@@ -354,7 +354,7 @@
 | `_coldstart_test/sample_reviews_100.csv` | 37.9 KB |  |
 | `agent_test_input.csv` | 27.9 KB |  |
 
-## 代码（259 项，1.4 MB）
+## 代码（261 项，1.4 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -401,6 +401,7 @@
 | `p1_train_models.py` | 8.3 KB |  |
 | `make_pause_snapshot.py` | 8.2 KB |  |
 | `ablation_train.py` | 8.2 KB |  |
+| `exp_transfer.py` | 8.1 KB |  |
 | `scope_classify.py` | 8.0 KB |  |
 | `make_clean_alerts_sheet.py` | 8.0 KB |  |
 | `predict_core.py` | 7.9 KB | 共享推理核心（含非英文显式拒绝） |
@@ -505,6 +506,7 @@
 | `realworld_eval_split.py` | 3.7 KB |  |
 | `v2_cv_doc.py` | 3.7 KB |  |
 | `safe_commit.py` | 3.7 KB |  |
+| `exp_a4_triage.py` | 3.6 KB |  |
 | `distilbert_vs_llm.py` | 3.6 KB |  |
 | `compare_passes.py` | 3.6 KB |  |
 | `archive_submission.py` | 3.6 KB |  |
@@ -685,7 +687,7 @@
 | `multi_label_model/` | 256.1 MB | 冻结的多标签归因模型权重（约 256MB），不入 git |
 | `sound_model/` | 256.1 MB | 冻结的二分类模型权重（约 256MB），不入 git |
 
-## 其他（176 项，59.5 MB）
+## 其他（179 项，59.8 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -697,6 +699,7 @@
 | `v2/p0_val_notes.jsonl` | 403.6 KB |  |
 | `v2/cv_b2_oof.json` | 367.4 KB |  |
 | `v2/review_treble.jsonl` | 294.2 KB |  |
+| `v2/transfer_categories.json` | 258.0 KB |  |
 | `v2/gold_set_notes.jsonl` | 245.0 KB |  |
 | `v2/p1_label_sample.json` | 232.7 KB |  |
 | `v2/review_s6_vocab.jsonl` | 215.7 KB |  |
@@ -708,6 +711,7 @@
 | `v2/types_val_notes.jsonl` | 84.5 KB |  |
 | `v2/human_gold.json` | 71.0 KB |  |
 | `v2/clean_alerts_notes_ridx.jsonl` | 64.7 KB |  |
+| `v2/transfer_splits.json` | 56.9 KB |  |
 | `v2/s1_add100_notes.jsonl` | 53.5 KB |  |
 | `更新世界的锋芒_SoundInsight_决赛入围定稿作品.docx` | 49.7 KB |  |
 | `v2/gold_set_key.json` | 39.3 KB |  |
@@ -764,6 +768,7 @@
 | `hashes.txt` | 2.1 KB |  |
 | `v2/w5_cv.json` | 2.0 KB |  |
 | `v2/threshold_sweep_inscope.json` | 1.9 KB |  |
+| `v2/exp_a4_triage.json` | 1.9 KB |  |
 | `v2/exp_human_caliber.json` | 1.9 KB |  |
 | `v2/gold_set_agreement.json` | 1.8 KB |  |
 | `v2/v2_artifacts.json` | 1.8 KB |  |
