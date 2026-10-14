@@ -1,0 +1,3584 @@
+[
+  {
+    "row_index": 25438,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 4619,
+    "verdict": "1",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 34959,
+    "verdict": "1",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 96119,
+    "verdict": "1",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 34521,
+    "verdict": "1",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 26724,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 98049,
+    "verdict": "1",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 15529,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 89891,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 58810,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 95777,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 64960,
+    "verdict": "1",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 12344,
+    "verdict": "?",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 8560,
+    "verdict": "1",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 25501,
+    "verdict": "1",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 45927,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 21425,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 1396,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 16378,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 79475,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 37543,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 34675,
+    "verdict": "1",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 25007,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 27324,
+    "verdict": "1",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 63294,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 46175,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 68068,
+    "verdict": "1",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 13575,
+    "verdict": "1",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 76851,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 79022,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 44574,
+    "verdict": "1",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 35940,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 25502,
+    "verdict": "1",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 98085,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 70559,
+    "verdict": "1",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 23427,
+    "verdict": "1",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 57598,
+    "verdict": "1",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 29096,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 32500,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 73781,
+    "verdict": "?",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 76888,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 93450,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 14738,
+    "verdict": "1",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 46911,
+    "verdict": "1",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 21351,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 646,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 79665,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 50050,
+    "verdict": "1",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 31011,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 43718,
+    "verdict": "1",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 62571,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 59503,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 82547,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 93586,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 32499,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 72257,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 69032,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 67490,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 23958,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 16088,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 95215,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 86935,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 85135,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 34857,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 31267,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 89589,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 16905,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 9245,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 70369,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 71603,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 37002,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 97738,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 6008,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 67824,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 32606,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 61356,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 50550,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 66564,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 19922,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 93643,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 40908,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 15685,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 14948,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 92160,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 33200,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 13657,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 57706,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 1451,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 70806,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 59891,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 78352,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 89091,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 71001,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 76147,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 55077,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 89500,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 66769,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 65021,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 9735,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 57764,
+    "verdict": "0",
+    "sheet": "answer_sheet_p0_accept",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 59122,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 55621,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 24079,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 63262,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 67986,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 95969,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 43913,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 61780,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 23573,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 24505,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 10956,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 60999,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 43719,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 90389,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 33456,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 64759,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 22765,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 34061,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 59901,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 35130,
+    "verdict": "?",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 57733,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 13362,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 42489,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 62428,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 34653,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 69284,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 5305,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 1207,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 46429,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 34712,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 23194,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 24258,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 25225,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 95717,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 6104,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 92945,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 40038,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 2988,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 87645,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 6505,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 24227,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 97005,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 60952,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 90028,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 57305,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 41424,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 86852,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 61320,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 83743,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 70167,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 70165,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 58646,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 12343,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 69014,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 77778,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 63670,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 88192,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 94690,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 37819,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 5859,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 90773,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 19694,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 34669,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 11944,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 13541,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 27729,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 1608,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 9174,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 16761,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 19854,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 45110,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 35509,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 27708,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 27594,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 51387,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 703,
+    "verdict": "1",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 52090,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 16385,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 66866,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 26503,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 50349,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 79125,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 34913,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 35913,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 25819,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 78278,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 48052,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 32571,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 84074,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 21070,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 88454,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 70504,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 25503,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 76971,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 5439,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 96138,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 34688,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 7958,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 19673,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 70054,
+    "verdict": "0",
+    "sheet": "answer_sheet_recheck",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 59413,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 4757,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 89450,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 10164,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 79664,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 1395,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 30084,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 33590,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 98362,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 10976,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 83289,
+    "verdict": "?",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 9337,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 60709,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 17025,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 95846,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 53185,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 38200,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 29132,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 31310,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 26233,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 64542,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 4223,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 17119,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 24149,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 72146,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 29726,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 76431,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 60558,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 29256,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 33395,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 73747,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 96900,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 99736,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 40797,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 52427,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 44282,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 77411,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 93713,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 74677,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 26209,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 27730,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 82574,
+    "verdict": "?",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 95780,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 56094,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 26252,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 43662,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 1317,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 11517,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 33504,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 40997,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 63290,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 43357,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 40222,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 27488,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 93390,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 54829,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 40051,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 91225,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 52317,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 6471,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 77218,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 10083,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 73181,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 53549,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 55298,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 63960,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 7120,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 84945,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 70637,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 82283,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 11697,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 72141,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 6659,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 23883,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 82347,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 49595,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 64064,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 52898,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 68823,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 54131,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 1238,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 7430,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 29239,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 36626,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 55829,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 34252,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 45934,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 86356,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 97459,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 70780,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 56578,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 83856,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_accept",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 50617,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 20991,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 56156,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 52688,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 90462,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 44852,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 85677,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 99245,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 56786,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 97725,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 14876,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 22030,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 78705,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 72270,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 27811,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 5320,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 30567,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 28365,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 85787,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 33206,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 61445,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 76475,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 90511,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 74742,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 22859,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 66001,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 77324,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 21618,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 77079,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 46014,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 82491,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 34826,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 22258,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 97014,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 63651,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 47618,
+    "verdict": "?",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 2711,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 32514,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 7785,
+    "verdict": "1",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 51854,
+    "verdict": "0",
+    "sheet": "answer_sheet_xcat_mini",
+    "domain": "音箱"
+  },
+  {
+    "row_index": 1023,
+    "verdict": "?",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 2451,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 4850,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 5216,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 5432,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 6855,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 11207,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 13991,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 13994,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 14387,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 16897,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 17690,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 19825,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 21273,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 22038,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 22387,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 22734,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 22811,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 22922,
+    "verdict": "1",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 23047,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 23205,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 26478,
+    "verdict": "1",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 27299,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 27300,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 27311,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 27312,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 27327,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 29378,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 32133,
+    "verdict": "?",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 32453,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 32863,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 33864,
+    "verdict": "1",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 35144,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 35145,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 37864,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 38043,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 38254,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 39435,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 40968,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 40970,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 40971,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 41497,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 41524,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 42018,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 42020,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 42208,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 42783,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 44213,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 44244,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 45428,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 45643,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 46512,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 47081,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 47216,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 48712,
+    "verdict": "1",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 48935,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 48954,
+    "verdict": "1",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 50286,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 51053,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 52697,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 53209,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 54053,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 56730,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 56735,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 60745,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 61844,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 64325,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 64488,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 66946,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 68366,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 69237,
+    "verdict": "1",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 70314,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 71152,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 71681,
+    "verdict": "1",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 73496,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 76387,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 77416,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 79412,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 81389,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 83120,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 83447,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 83449,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 84040,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 84136,
+    "verdict": "1",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 84709,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 85126,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 86056,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 88555,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 89677,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 90968,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 91624,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 91674,
+    "verdict": "?",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 93022,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 94394,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 95473,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 97060,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 98196,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 98210,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 99061,
+    "verdict": "1",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 99715,
+    "verdict": "0",
+    "sheet": "answer_sheet_vocab_test",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 56690,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 73105,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 88740,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 4110,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 26840,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 37653,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 5401,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 2398,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 29893,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 5475,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 59076,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 68370,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 49217,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 97641,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 64442,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 58942,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 14952,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 14909,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 79147,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 81416,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 33067,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 70225,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 67455,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 61322,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 54979,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 9289,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 37808,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 42014,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 23768,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 64902,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 69265,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 4639,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 37364,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 44137,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 86608,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 59999,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 64445,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 39230,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 74319,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 81552,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 13971,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 89801,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 80126,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 48109,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 73641,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 67220,
+    "verdict": "?",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 6574,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 9348,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 33383,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 21224,
+    "verdict": "0",
+    "sheet": "answer_sheet_s5_control",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 37444,
+    "verdict": "1",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 46128,
+    "verdict": "1",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 68396,
+    "verdict": "1",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 80286,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 393,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 86315,
+    "verdict": "?",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 21936,
+    "verdict": "?",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 35256,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 27446,
+    "verdict": "?",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 46119,
+    "verdict": "?",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 46780,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 98130,
+    "verdict": "?",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 73598,
+    "verdict": "?",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 63047,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 13352,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 30882,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 63331,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 33010,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 45920,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 17822,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 10807,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 64128,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 60626,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 2214,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 10407,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 12969,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 82553,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 31940,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 62304,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 31699,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 84735,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 51073,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 74237,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 47614,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 68008,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 81265,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 98215,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 43354,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 25419,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 993,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 17392,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 41764,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 46771,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 41957,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 32663,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 42891,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 30453,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 32987,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 17465,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 5812,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 88473,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 24442,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 87235,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 18023,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 28915,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 34606,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 71384,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 82266,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 88431,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 60612,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 82027,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 89050,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 57886,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 25756,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 1423,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 86754,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 85490,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 19634,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 60510,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 54995,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 72358,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 15939,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 48877,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 90422,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 65831,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 35976,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 40982,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 27350,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 28569,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 7100,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 70686,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 2143,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 73727,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 5775,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 49889,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 7486,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 6047,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 94449,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 73739,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 49376,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 7887,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 77271,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 20928,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 68246,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 86833,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 57714,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 87596,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 62047,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 7559,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 20333,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 84106,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 208,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 92648,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 90568,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 66199,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 33918,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 35481,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 67204,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 34539,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 29513,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 85516,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 33296,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 19201,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 1943,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  },
+  {
+    "row_index": 2727,
+    "verdict": "0",
+    "sheet": "answer_sheet_clean_alerts",
+    "domain": "耳机"
+  }
+]

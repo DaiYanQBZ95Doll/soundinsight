@@ -1,6 +1,6 @@
 # 文件地图（由 make_ai_handoff.py 自动生成，勿手改）
 
-> 生成时间：2026-10-14 21:31；共 778 个条目；体积单位 KB/MB。
+> 生成时间：2026-10-14 21:45；共 784 个条目；体积单位 KB/MB。
 
 ## 提交物（5 项，44.3 MB）
 
@@ -62,7 +62,7 @@
 | `confidence_tiered.md` | 0.7 KB | 三星补漏置信度分层与中置信剔除记录 |
 | `significance_test.md` | 0.6 KB | Welch t 检验（p=0.000932） |
 
-## 过程与交接文档（150 项，4.9 MB）
+## 过程与交接文档（151 项，4.9 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -98,7 +98,7 @@
 | `docs/gold_set/s5_clean_probe.csv` | 43.6 KB |  |
 | `docs/gold_set/xcat_mini.csv` | 40.9 KB |  |
 | `docs/final_project_review_and_execution_plan.md` | 36.3 KB |  |
-| `docs/demo_uptime_log.md` | 29.0 KB |  |
+| `docs/demo_uptime_log.md` | 29.3 KB |  |
 | `docs/retrospective_and_reflection.md` | 27.9 KB |  |
 | `docs/gold_set/answer_sheet_s5_control.md` | 25.1 KB |  |
 | `docs/three_stage_comparison.md` | 21.9 KB |  |
@@ -115,6 +115,7 @@
 | `docs/reassessment_after_credential.md` | 14.6 KB |  |
 | `docs/bus/round-01/qwen.md` | 14.1 KB |  |
 | `docs/extrapolation_register.md` | 13.8 KB |  |
+| `docs/thesis/02_实验方案.md` | 13.3 KB |  |
 | `docs/file_inventory.md` | 12.8 KB | 项目文件总索引 |
 | `docs/三方探讨意见.txt` | 12.8 KB |  |
 | `docs/gold_set/human_rulings_dsh.md` | 12.6 KB |  |
@@ -122,7 +123,6 @@
 | `PROJECT_BRIEF_QWEN.md` | 11.6 KB |  |
 | `docs/N_line_handoff_protocol.md` | 11.2 KB |  |
 | `docs/finals_stage.md` | 11.0 KB |  |
-| `docs/thesis/02_实验方案.md` | 10.5 KB |  |
 | `docs/decision_request_v15_and_nline.md` | 10.4 KB |  |
 | `docs/pre_lock_completeness_audit.md` | 10.4 KB |  |
 | `docs/progress_report_current.md` | 10.4 KB |  |
@@ -174,8 +174,8 @@
 | `docs/e2_erratum.md` | 4.2 KB |  |
 | `docs/p0_preregistration.md` | 4.1 KB |  |
 | `docs/bus/round-02/s5_receipt_evidence.md` | 4.1 KB |  |
+| `docs/repo_hygiene_scan.md` | 3.7 KB |  |
 | `docs/gold_set/clean_pool_disc_items.csv` | 3.6 KB |  |
-| `docs/repo_hygiene_scan.md` | 3.5 KB |  |
 | `docs/dataset_audit.md` | 3.5 KB | 数据集字段考古 |
 | `docs/M8a_submission_precheck.md` | 3.5 KB |  |
 | `docs/N4_target_argument.md` | 3.5 KB |  |
@@ -214,6 +214,7 @@
 | `docs/thesis/tables/exp_results.md` | 1.0 KB |  |
 | `docs/coldstart_test.md` | 0.9 KB |  |
 | `docs/gold_set/human_rulings_qwen.md` | 0.9 KB |  |
+| `docs/thesis/tables/human_caliber.md` | 0.8 KB |  |
 | `docs/checklist_version.json` | 0.8 KB |  |
 | `docs/year_split_output.txt` | 0.8 KB | 年份分桶脚本输出原文 |
 
@@ -353,7 +354,7 @@
 | `_coldstart_test/sample_reviews_100.csv` | 37.9 KB |  |
 | `agent_test_input.csv` | 27.9 KB |  |
 
-## 代码（257 项，1.3 MB）
+## 代码（259 项，1.4 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -391,6 +392,7 @@
 | `outside_gate_fp.py` | 8.9 KB |  |
 | `make_clean_probe.py` | 8.9 KB |  |
 | `v2_w7_calibration.py` | 8.9 KB |  |
+| `exp_human_caliber.py` | 8.5 KB |  |
 | `s2_docs.py` | 8.5 KB |  |
 | `make_s1_add100.py` | 8.4 KB |  |
 | `make_attribution_sheet.py` | 8.4 KB |  |
@@ -483,6 +485,7 @@
 | `analyze_s5.py` | 4.3 KB |  |
 | `measure_clean_disc.py` | 4.3 KB |  |
 | `retime_srt.py` | 4.2 KB |  |
+| `make_thesis_tables.py` | 4.2 KB |  |
 | `score_recheck_full.py` | 4.1 KB |  |
 | `check_external_deps.py` | 4.1 KB |  |
 | `check_brief_alignment.py` | 4.1 KB |  |
@@ -506,6 +509,7 @@
 | `compare_passes.py` | 3.6 KB |  |
 | `archive_submission.py` | 3.6 KB |  |
 | `extend_data.py` | 3.6 KB |  |
+| `build_human_gold.py` | 3.6 KB |  |
 | `baseline_cv.py` | 3.5 KB |  |
 | `verify_demo_end_to_end.py` | 3.5 KB |  |
 | `score_xcat_accept.py` | 3.5 KB |  |
@@ -540,7 +544,6 @@
 | `update_finals_hashes.py` | 2.6 KB |  |
 | `capture_demo_output.py` | 2.6 KB |  |
 | `apply_mid_demotion.py` | 2.6 KB |  |
-| `make_thesis_tables.py` | 2.6 KB |  |
 | `make_bias_probe.py` | 2.6 KB |  |
 | `rebuild_video_timing.py` | 2.5 KB |  |
 | `check_human_overlap.py` | 2.4 KB |  |
@@ -682,7 +685,7 @@
 | `multi_label_model/` | 256.1 MB | 冻结的多标签归因模型权重（约 256MB），不入 git |
 | `sound_model/` | 256.1 MB | 冻结的二分类模型权重（约 256MB），不入 git |
 
-## 其他（173 项，59.4 MB）
+## 其他（176 项，59.5 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -703,6 +706,7 @@
 | `v2/clean_alerts_notes.jsonl` | 89.4 KB |  |
 | `v2/gate_outside_review.jsonl` | 86.8 KB |  |
 | `v2/types_val_notes.jsonl` | 84.5 KB |  |
+| `v2/human_gold.json` | 71.0 KB |  |
 | `v2/clean_alerts_notes_ridx.jsonl` | 64.7 KB |  |
 | `v2/s1_add100_notes.jsonl` | 53.5 KB |  |
 | `更新世界的锋芒_SoundInsight_决赛入围定稿作品.docx` | 49.7 KB |  |
@@ -760,6 +764,7 @@
 | `hashes.txt` | 2.1 KB |  |
 | `v2/w5_cv.json` | 2.0 KB |  |
 | `v2/threshold_sweep_inscope.json` | 1.9 KB |  |
+| `v2/exp_human_caliber.json` | 1.9 KB |  |
 | `v2/gold_set_agreement.json` | 1.8 KB |  |
 | `v2/v2_artifacts.json` | 1.8 KB |  |
 | `v2/w6_split_manifest.json` | 1.8 KB |  |
@@ -819,6 +824,7 @@
 | `v2/exp_b2lr_test_metrics.json` | 0.5 KB |  |
 | `v2/attribution_llm_coverage.json` | 0.4 KB |  |
 | `v2/xcat_accept_scored.json` | 0.4 KB |  |
+| `v2/exp_label_sensitivity.json` | 0.4 KB |  |
 | `per_class_thresholds_probe.json` | 0.4 KB |  |
 | `v2/exp_undersample.json` | 0.4 KB |  |
 | `v2/exp_a1_gate.json` | 0.4 KB |  |

@@ -1,0 +1,101 @@
+{
+  "n_human": 581,
+  "label_agreement": {
+    "human_vs_v2llm": {
+      "n": 581,
+      "agreement": 0.8692,
+      "kappa": 0.5854
+    },
+    "human_vs_v1": {
+      "n": 581,
+      "agreement": 0.8141,
+      "kappa": 0.3735
+    },
+    "v2llm_vs_v1": {
+      "n": 581,
+      "agreement": 0.9071,
+      "kappa": 0.6251
+    },
+    "disagreement_types": {
+      "llm_false_positive": 19,
+      "llm_false_negative": 57
+    }
+  },
+  "human_set_metrics": {
+    "B1": {
+      "acc": 0.642,
+      "P": 0.3538,
+      "R": 0.697,
+      "F1": 0.4694,
+      "tp": 92,
+      "fp": 168,
+      "fn": 40
+    },
+    "B2": {
+      "acc": 0.8176,
+      "P": 0.6354,
+      "R": 0.4621,
+      "F1": 0.5351,
+      "tp": 61,
+      "fp": 35,
+      "fn": 71
+    },
+    "M_hard": {
+      "acc": 0.8606,
+      "P": 0.7629,
+      "R": 0.5606,
+      "F1": 0.6463,
+      "tp": 74,
+      "fp": 23,
+      "fn": 58
+    },
+    "M_base": {
+      "acc": 0.8537,
+      "P": 0.7423,
+      "R": 0.5455,
+      "F1": 0.6288,
+      "tp": 72,
+      "fp": 25,
+      "fn": 60
+    }
+  },
+  "mcnemar_human": {
+    "B1_vs_B2": {
+      "onlyA": 62,
+      "onlyB": 164,
+      "chi2": 45.137,
+      "p": 0.0
+    },
+    "B1_vs_M_hard": {
+      "onlyA": 48,
+      "onlyB": 175,
+      "chi2": 71.193,
+      "p": 0.0
+    },
+    "B1_vs_M_base": {
+      "onlyA": 48,
+      "onlyB": 171,
+      "chi2": 67.963,
+      "p": 0.0
+    },
+    "B2_vs_M_hard": {
+      "onlyA": 19,
+      "onlyB": 44,
+      "chi2": 9.143,
+      "p": 0.0025
+    },
+    "B2_vs_M_base": {
+      "onlyA": 22,
+      "onlyB": 43,
+      "chi2": 6.154,
+      "p": 0.01311
+    },
+    "M_hard_vs_M_base": {
+      "onlyA": 14,
+      "onlyB": 10,
+      "chi2": 0.375,
+      "p": 0.54029
+    }
+  },
+  "caveat": "人工集为分数分层样本（非随机）→ 绝对指标不可外推总体，仅用于方法间配对比较与口径差异分析"
+}
