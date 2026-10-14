@@ -1,0 +1,10 @@
+{
+  "model": "roberta-base（本地离线可得；非 bert-base，如实标注替代）",
+  "epochs": 3,
+  "lr": 2e-05,
+  "batch": 16,
+  "max_len": 192,
+  "seed": 42,
+  "n_train": 10096,
+  "seconds": 742.3
+}

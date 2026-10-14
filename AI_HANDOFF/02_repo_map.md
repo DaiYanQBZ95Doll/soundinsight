@@ -1,6 +1,6 @@
 # 文件地图（由 make_ai_handoff.py 自动生成，勿手改）
 
-> 生成时间：2026-10-14 23:10；共 823 个条目；体积单位 KB/MB。
+> 生成时间：2026-10-14 23:25；共 825 个条目；体积单位 KB/MB。
 
 ## 提交物（5 项，44.3 MB）
 
@@ -98,17 +98,17 @@
 | `docs/gold_set/s5_clean_probe.csv` | 43.6 KB |  |
 | `docs/gold_set/xcat_mini.csv` | 40.9 KB |  |
 | `docs/final_project_review_and_execution_plan.md` | 36.3 KB |  |
-| `docs/demo_uptime_log.md` | 30.6 KB |  |
+| `docs/demo_uptime_log.md` | 30.9 KB |  |
 | `docs/retrospective_and_reflection.md` | 27.9 KB |  |
 | `docs/gold_set/answer_sheet_s5_control.md` | 25.1 KB |  |
 | `docs/three_stage_comparison.md` | 21.9 KB |  |
+| `docs/thesis/02_实验方案.md` | 21.6 KB |  |
 | `docs/project_full_record.md` | 21.6 KB | 初赛→复赛全流程记录 |
 | `docs/gold_set/bias_probe_sheet.md` | 21.5 KB |  |
 | `docs/bus/round-03/kimi-audit-round03.md` | 21.2 KB |  |
 | `docs/v2_acceptance_benchmark.md` | 20.4 KB |  |
 | `docs/D13_seal_declaration.md` | 20.1 KB | D13 封包声明（提交技术质检终审） |
 | `docs/final_review_and_execution_plan.md` | 19.9 KB |  |
-| `docs/thesis/02_实验方案.md` | 19.1 KB |  |
 | `docs/gold_set/gold_standard_findings.md` | 18.1 KB |  |
 | `docs/overnight_summary.md` | 17.3 KB |  |
 | `docs/bus/round-01/dsh.md` | 16.0 KB |  |
@@ -171,10 +171,10 @@
 | `docs/v3lite_filing.md` | 4.5 KB |  |
 | `docs/regrets_and_gaps.md` | 4.5 KB |  |
 | `docs/evidence_index_exp.md` | 4.4 KB |  |
+| `docs/repo_hygiene_scan.md` | 4.3 KB |  |
 | `docs/SUBMISSION_CHECKLIST.md` | 4.2 KB |  |
 | `docs/e2_erratum.md` | 4.2 KB |  |
 | `docs/p0_preregistration.md` | 4.1 KB |  |
-| `docs/repo_hygiene_scan.md` | 4.1 KB |  |
 | `docs/bus/round-02/s5_receipt_evidence.md` | 4.1 KB |  |
 | `docs/thesis/OVERNIGHT_LOG.md` | 3.8 KB |  |
 | `docs/gold_set/clean_pool_disc_items.csv` | 3.6 KB |  |
@@ -211,8 +211,8 @@
 | `docs/s2c_true_holdout.md` | 1.8 KB |  |
 | `docs/inscope_reeval.md` | 1.5 KB |  |
 | `docs/realworld_eval.md` | 1.4 KB |  |
+| `docs/thesis/tables/exp_results.md` | 1.3 KB |  |
 | `docs/bus/TEMPLATE.md` | 1.2 KB |  |
-| `docs/thesis/tables/exp_results.md` | 1.2 KB |  |
 | `docs/gold_set/human_rulings_kimi.md` | 1.2 KB |  |
 | `docs/bus/availability.json` | 1.1 KB |  |
 | `docs/coldstart_test.md` | 0.9 KB |  |
@@ -501,6 +501,7 @@
 | `check_external_deps.py` | 4.1 KB |  |
 | `check_brief_alignment.py` | 4.1 KB |  |
 | `score_vocab_test.py` | 4.1 KB |  |
+| `safe_commit.py` | 4.0 KB |  |
 | `tune_per_class_threshold.py` | 4.0 KB |  |
 | `check_docx_build.py` | 4.0 KB |  |
 | `score_xcat_mini.py` | 3.9 KB |  |
@@ -515,7 +516,6 @@
 | `make_current_output.py` | 3.7 KB |  |
 | `realworld_eval_split.py` | 3.7 KB |  |
 | `v2_cv_doc.py` | 3.7 KB |  |
-| `safe_commit.py` | 3.7 KB |  |
 | `exp_a4_triage.py` | 3.6 KB |  |
 | `distilbert_vs_llm.py` | 3.6 KB |  |
 | `compare_passes.py` | 3.6 KB |  |
@@ -699,7 +699,7 @@
 | `multi_label_model/` | 256.1 MB | 冻结的多标签归因模型权重（约 256MB），不入 git |
 | `sound_model/` | 256.1 MB | 冻结的二分类模型权重（约 256MB），不入 git |
 
-## 其他（201 项，60.8 MB）
+## 其他（203 项，60.8 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -750,6 +750,7 @@
 | `v2/exp_b4llm_zeroshot_test.json` | 17.2 KB |  |
 | `v2/retest_ids.json` | 16.5 KB |  |
 | `v2/exp_transfer_fewshot100_sp_test.json` | 12.8 KB |  |
+| `v2/exp_transfer_fewshot600_sp_test.json` | 12.8 KB |  |
 | `v2/exp_transfer_fewshot300_sp_test.json` | 12.6 KB |  |
 | `v2/exp_transfer_zeroshot_sp_test.json` | 12.5 KB |  |
 | `v2/exp_transfer_scratch600_sp_test.json` | 12.1 KB |  |
@@ -768,6 +769,7 @@
 | `v2/push_log.json` | 5.9 KB |  |
 | `当前输出版本_报告原文.md` | 5.0 KB |  |
 | `v2/w7_calibration.json` | 4.4 KB |  |
+| `v2/exp_transfer_summary.json` | 4.2 KB |  |
 | `v2/alert_scope_filtered.json` | 4.2 KB |  |
 | `v2/attribution_user_notes.json` | 4.2 KB |  |
 | `v2/w5_final.json` | 3.9 KB |  |
@@ -809,7 +811,6 @@
 | `v2/w2_perclass_thresholds.md` | 1.4 KB |  |
 | `v2/p0_accept_scored.json` | 1.3 KB |  |
 | `v2/s5_ids.json` | 1.3 KB |  |
-| `v2/exp_transfer_summary.json` | 1.3 KB |  |
 | `v2/p0_operating_points.json` | 1.2 KB |  |
 | `v2/disc_vs_v2_human.json` | 1.2 KB |  |
 | `v2/exp_transfer_human.json` | 1.2 KB |  |
@@ -855,6 +856,7 @@
 | `v2/exp_mbase_test_metrics.json` | 0.5 KB |  |
 | `difficulty_stratification.json` | 0.5 KB |  |
 | `v2/exp_b1_test_metrics.json` | 0.5 KB |  |
+| `v2/exp_b3roberta_test_metrics.json` | 0.5 KB |  |
 | `v2/exp_b4llm_fewshot5_test_metrics.json` | 0.5 KB |  |
 | `v2/exp_b2lr_test_metrics.json` | 0.5 KB |  |
 | `v2/exp_b4llm_zeroshot_test_metrics.json` | 0.5 KB |  |

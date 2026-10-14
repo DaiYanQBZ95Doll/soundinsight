@@ -75,8 +75,15 @@ def main() -> int:
 
     cmd = [GIT, "-c", "core.quotepath=false", "commit", "-q"]
     if args.msg_file:
-        with open(args.msg_file, encoding="utf-8") as fh:
-            args.message = [fh.read().strip()]
+        try:
+            with open(args.msg_file, encoding="utf-8") as fh:
+                _txt = fh.read().strip()
+        except OSError:
+            _txt = ""
+        if _txt:
+            args.message = [_txt]
+        else:
+            print("[安全提交] --msg-file 为空或不可读 → 回退使用 -m")
     if not args.message:
         print("[安全提交] 需要 -m 或 --msg-file 提供提交信息")
         return 2
