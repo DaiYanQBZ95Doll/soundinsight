@@ -1,6 +1,6 @@
 # 文件地图（由 make_ai_handoff.py 自动生成，勿手改）
 
-> 生成时间：2026-10-15 15:52；共 836 个条目；体积单位 KB/MB。
+> 生成时间：2026-10-15 16:03；共 840 个条目；体积单位 KB/MB。
 
 ## 提交物（5 项，44.3 MB）
 
@@ -62,7 +62,7 @@
 | `confidence_tiered.md` | 0.7 KB | 三星补漏置信度分层与中置信剔除记录 |
 | `significance_test.md` | 0.6 KB | Welch t 检验（p=0.000932） |
 
-## 过程与交接文档（158 项，4.9 MB）
+## 过程与交接文档（159 项，4.9 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -98,11 +98,11 @@
 | `docs/gold_set/s5_clean_probe.csv` | 43.6 KB |  |
 | `docs/gold_set/xcat_mini.csv` | 40.9 KB |  |
 | `docs/final_project_review_and_execution_plan.md` | 36.3 KB |  |
-| `docs/demo_uptime_log.md` | 31.1 KB |  |
+| `docs/demo_uptime_log.md` | 31.4 KB |  |
 | `docs/retrospective_and_reflection.md` | 27.9 KB |  |
 | `docs/gold_set/answer_sheet_s5_control.md` | 25.1 KB |  |
+| `docs/thesis/02_实验方案.md` | 22.8 KB |  |
 | `docs/three_stage_comparison.md` | 21.9 KB |  |
-| `docs/thesis/02_实验方案.md` | 21.6 KB |  |
 | `docs/project_full_record.md` | 21.6 KB | 初赛→复赛全流程记录 |
 | `docs/gold_set/bias_probe_sheet.md` | 21.5 KB |  |
 | `docs/bus/round-03/kimi-audit-round03.md` | 21.2 KB |  |
@@ -185,6 +185,7 @@
 | `docs/w4_mining_estimate.md` | 3.4 KB |  |
 | `docs/SUBMISSION_RECORD.md` | 3.3 KB |  |
 | `docs/M3b_judge_access_guide.md` | 3.3 KB |  |
+| `docs/thesis/06_晨间汇报.md` | 3.2 KB |  |
 | `docs/token_and_cost_budget.md` | 3.2 KB |  |
 | `docs/roadshow_slides_corrections.md` | 3.2 KB |  |
 | `docs/N3_calibration_evidence.md` | 3.1 KB |  |
@@ -361,7 +362,7 @@
 | `_coldstart_test/sample_reviews_100.csv` | 37.9 KB |  |
 | `agent_test_input.csv` | 27.9 KB |  |
 
-## 代码（273 项，1.4 MB）
+## 代码（274 项，1.4 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -497,6 +498,7 @@
 | `make_bus_index.py` | 4.4 KB |  |
 | `verify_finals_package.py` | 4.4 KB |  |
 | `check_refs_and_deps.py` | 4.4 KB |  |
+| `exp_cv_compare3.py` | 4.4 KB |  |
 | `exp_transfer_eval.py` | 4.4 KB |  |
 | `analyze_s5.py` | 4.3 KB |  |
 | `measure_clean_disc.py` | 4.3 KB |  |
@@ -706,7 +708,7 @@
 | `multi_label_model/` | 256.1 MB | 冻结的多标签归因模型权重（约 256MB），不入 git |
 | `sound_model/` | 256.1 MB | 冻结的二分类模型权重（约 256MB），不入 git |
 
-## 其他（207 项，61.2 MB）
+## 其他（209 项，61.2 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -818,6 +820,7 @@
 | `.gitignore` | 1.5 KB |  |
 | `v2/ai_scope_classification.json` | 1.4 KB |  |
 | `v2/w2_perclass_thresholds.md` | 1.4 KB |  |
+| `v2/exp_cv_compare3.json` | 1.3 KB |  |
 | `v2/p0_accept_scored.json` | 1.3 KB |  |
 | `v2/s5_ids.json` | 1.3 KB |  |
 | `v2/p0_operating_points.json` | 1.2 KB |  |
@@ -832,6 +835,7 @@
 | `v2/w4_strata.json` | 1.0 KB |  |
 | `v2/v3lite_eval_test.json` | 1.0 KB |  |
 | `v2/attribution_scored.json` | 1.0 KB |  |
+| `_cm3.txt` | 1.0 KB |  |
 | `v2/monitor_state.json` | 1.0 KB |  |
 | `v2/head_to_head.json` | 1.0 KB |  |
 | `v2/w1_eval_model_maxlen128_segment(seg128_stride64)_val_v3_test.json` | 0.9 KB |  |
