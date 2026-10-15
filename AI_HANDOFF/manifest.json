@@ -1,14 +1,14 @@
 {
- "generated": "2026-10-15 17:25",
+ "generated": "2026-10-15 17:36",
  "root": "C:\\deepseek-harness-master\\soundinsight",
- "count": 850,
+ "count": 851,
  "entries": [
   {
    "path": ".chain.lock",
    "category": "其他",
    "size_bytes": 33,
    "purpose": "",
-   "sha256_16": "30c96ad5641abee97f4006ae5b9e68947c0544ed8d6c237c0f93764d4e021b71"
+   "sha256_16": "77bc3986a43d22289bb93108baf86ad41d40a4dabc434d8567d99719d05d810f"
   },
   {
    "path": ".gitignore",
@@ -137,11 +137,11 @@
    "sha256_16": "76f604cea56368c7ef53550c25f4cc3053e6d6b1ba5475276f07fac8cd1a209f"
   },
   {
-   "path": "_cm9.txt",
+   "path": "_cmA.txt",
    "category": "其他",
-   "size_bytes": 826,
+   "size_bytes": 1015,
    "purpose": "",
-   "sha256_16": "ffa6af447abe3f19582e9f8b42bd9e54f931394fcbe4df53209188f1c745db0c"
+   "sha256_16": "6c179ede83e453ae9c19703ff953d099dec8f8931d1664bf6de6e66afd79c36f"
   },
   {
    "path": "_log38.py",
@@ -937,9 +937,9 @@
   {
    "path": "hashes.txt",
    "category": "其他",
-   "size_bytes": 2174,
+   "size_bytes": 2175,
    "purpose": "",
-   "sha256_16": "7e900b1e073a2af86af7f3cfdb71fa03e071624f610538e34c70e2a31f3d318c"
+   "sha256_16": "8b8cfce1d44eab86a778bbe1468b3549129be870f22d665d18fcc1cdb677792d"
   },
   {
    "path": "human_review_50.csv",
@@ -1590,7 +1590,7 @@
    "category": "验证报告",
    "size_bytes": 15512,
    "purpose": "数字一致性审计结果（含官方模板格式对照节）",
-   "sha256_16": "0a6358515bb966c51fa0a39e1d3fc1ab12a9249a9f8383e347df610ff1c9d425"
+   "sha256_16": "3a37393fabe272420839aef1769836cd7192a9a2814946729fe106852c940e48"
   },
   {
    "path": "outside_gate_fp.py",
@@ -2771,16 +2771,16 @@
   {
    "path": "更新世界的锋芒_SoundInsight_其他材料.zip",
    "category": "提交物",
-   "size_bytes": 1676632,
+   "size_bytes": 1676634,
    "purpose": "",
-   "sha256_16": "8ee94c7eb425e7dca55b58d80aafd215b85fb4348dca8c4b78581e1fb1498d63"
+   "sha256_16": "66541d5585728574a831e7327e6f4758cb1e920199a280c0fa791f3fc1a35351"
   },
   {
    "path": "更新世界的锋芒_SoundInsight_决赛入围定稿作品.docx",
    "category": "其他",
    "size_bytes": 50886,
    "purpose": "",
-   "sha256_16": "46cb758de144be78cc9821fe6658d24823b682d040e2d32552d49434c6981ea8"
+   "sha256_16": "6057a0e6617b2a4986b8d79dcee36eb725fec801083da46893901342e714ad18"
   },
   {
    "path": "更新世界的锋芒_SoundInsight_复赛作品.docx",
@@ -2983,7 +2983,7 @@
    "category": "过程与交接文档",
    "size_bytes": 5284,
    "purpose": "",
-   "sha256_16": "d63671eefb259548fa6d52fe8bb119828ff56c015fc189c987635eb25785d8f2"
+   "sha256_16": "066bc9a32ea3c007d57ff6c86e80effc5d254e190b232104c655080b42fd5860"
   },
   {
    "path": "docs/POSTMORTEM.md",
@@ -2997,7 +2997,7 @@
    "category": "过程与交接文档",
    "size_bytes": 15193,
    "purpose": "",
-   "sha256_16": "8a05e735083f0b3b0a39e03bae81d96cdadcc639fc5e69078963123512f4360b"
+   "sha256_16": "678c8a101a36668ff529b49c97e8501ce883eac7100ae78b15f4a8e3d9fc7169"
   },
   {
    "path": "docs/SUBMISSION_CHECKLIST.md",
@@ -3100,9 +3100,9 @@
   {
    "path": "docs/demo_uptime_log.md",
    "category": "过程与交接文档",
-   "size_bytes": 33709,
+   "size_bytes": 34016,
    "purpose": "",
-   "sha256_16": "2cd37e2f583aa25f19a4a1a539498f50d8636c1ac8ead244e77497730fe5b7aa"
+   "sha256_16": "19690171036c01fbe4013d13146bc7c27fbaa62e64902cc516bd6ee0c9c8ccab"
   },
   {
    "path": "docs/difficulty_stratification.md",
@@ -3326,7 +3326,7 @@
    "category": "过程与交接文档",
    "size_bytes": 4401,
    "purpose": "",
-   "sha256_16": "1b93f22a8e4a94a6f29783a257b34caef35eeee9f9435974da0b7a8c998255d5"
+   "sha256_16": "d629d7af91086abb60bb4e32785a43c72ee72ebdeb21eedeef4de8c98ac95f6b"
   },
   {
    "path": "docs/retrospective_and_reflection.md",
@@ -3515,7 +3515,7 @@
    "category": "过程与交接文档",
    "size_bytes": 6042,
    "purpose": "",
-   "sha256_16": "92ee6fbacd14af7bff891e4ac86f66faebc9b5b0f72678febe621be28e14d5a4"
+   "sha256_16": "2d62fe2324b8d132aa135d0f8afb1291ec71ab8ba88a957b820d84d0dc8f4adc"
   },
   {
    "path": "docs/bus/README.md",
@@ -3952,6 +3952,13 @@
    "sha256_16": "21579057032531a3878706b0cc614946d921b867f99e91564cd1759df8fb22c0"
   },
   {
+   "path": "docs/thesis/09_小论文选题与结构.md",
+   "category": "过程与交接文档",
+   "size_bytes": 3896,
+   "purpose": "",
+   "sha256_16": "c2c67d7c83ba8247f77b17bba22cb78f986c766ac1687e04d2579868d4203851"
+  },
+  {
    "path": "docs/thesis/OVERNIGHT_LOG.md",
    "category": "过程与交接文档",
    "size_bytes": 4599,
@@ -4257,7 +4264,7 @@
    "category": "其他",
    "size_bytes": 90,
    "purpose": "",
-   "sha256_16": "ce08754a94f45690457cd090ff23c724abe146f2c6db88adac73c521bf27fa35"
+   "sha256_16": "dcc84dbb40c1f0a8c5c029350ac15daf31425ed7e864e87669489d32b8a76cf6"
   },
   {
    "path": "v2/clean_alert_rate.json",
