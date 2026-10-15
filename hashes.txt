@@ -182,12 +182,13 @@
 
 
 
+
 # ===== 决赛包（v2 口径）=====
 # 决赛包（v2 口径）及其内部四件提交物在打包时刻的校验值；完整 SHA256。
 # 复赛包（上方一段）为已提交冻结物，两者互不影响。
-  45,488,799 B  sha256:c2344e77a75327c0dd0136013cce26a22041c6b029da7a353f0aa936d9b4860d  更新世界的锋芒_SoundInsight_决赛入围定稿作品.zip
-      50,886 B  sha256:5514fd1cebe5804ffb119f8bb5793d72dfbc65d5be88590c67f411a14f9923c5  更新世界的锋芒_SoundInsight_决赛入围定稿作品.docx
+  45,488,789 B  sha256:29f087ade1cd7ee3641279a6f20572fe8a7e577dcbc770e72a96975f92ebb336  更新世界的锋芒_SoundInsight_决赛入围定稿作品.zip
+      50,886 B  sha256:96af660e90e8f5a8706b9db64b2b81c99f845071addbeca12eb68bd1c1524b0b  更新世界的锋芒_SoundInsight_决赛入围定稿作品.docx
      111,939 B  sha256:5a32f2959c108ac8f5bae825c19e3a1d52e4a816be858646a7228bc58953c4d4  更新世界的锋芒_SoundInsight_Demo.zip
 # 视频入包版本为 faststart 重排版（数据逐块验证零改动，见 verify_faststart.py）
   48,375,526 B  sha256:6f942099edeba79850c68dac2532022f9f7712f08df1ab3035cf0c07ab411634  更新世界的锋芒_SoundInsight_演示视频.mp4
-   1,676,638 B  sha256:e01a418dbea82ed103de34783229b1470e4bbc327f0ce5cfc8004e69a17b3f2e  更新世界的锋芒_SoundInsight_其他材料.zip
+   1,676,634 B  sha256:dc4410e75826438535d02215a37a00faa7f929b8532ca04207821323fe6ebca1  更新世界的锋芒_SoundInsight_其他材料.zip
