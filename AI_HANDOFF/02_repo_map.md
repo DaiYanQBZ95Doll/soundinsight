@@ -1,6 +1,6 @@
 # 文件地图（由 make_ai_handoff.py 自动生成，勿手改）
 
-> 生成时间：2026-10-15 16:29；共 843 个条目；体积单位 KB/MB。
+> 生成时间：2026-10-15 16:44；共 845 个条目；体积单位 KB/MB。
 
 ## 提交物（5 项，44.3 MB）
 
@@ -98,10 +98,10 @@
 | `docs/gold_set/s5_clean_probe.csv` | 43.6 KB |  |
 | `docs/gold_set/xcat_mini.csv` | 40.9 KB |  |
 | `docs/final_project_review_and_execution_plan.md` | 36.3 KB |  |
-| `docs/demo_uptime_log.md` | 31.9 KB |  |
+| `docs/demo_uptime_log.md` | 32.2 KB |  |
 | `docs/retrospective_and_reflection.md` | 27.9 KB |  |
+| `docs/thesis/02_实验方案.md` | 25.7 KB |  |
 | `docs/gold_set/answer_sheet_s5_control.md` | 25.1 KB |  |
-| `docs/thesis/02_实验方案.md` | 22.8 KB |  |
 | `docs/three_stage_comparison.md` | 21.9 KB |  |
 | `docs/project_full_record.md` | 21.6 KB | 初赛→复赛全流程记录 |
 | `docs/gold_set/bias_probe_sheet.md` | 21.5 KB |  |
@@ -180,9 +180,9 @@
 | `docs/p0_preregistration.md` | 4.1 KB |  |
 | `docs/bus/round-02/s5_receipt_evidence.md` | 4.1 KB |  |
 | `docs/gold_set/clean_pool_disc_items.csv` | 3.6 KB |  |
+| `docs/thesis/06_晨间汇报.md` | 3.6 KB |  |
 | `docs/dataset_audit.md` | 3.5 KB | 数据集字段考古 |
 | `docs/M8a_submission_precheck.md` | 3.5 KB |  |
-| `docs/thesis/06_晨间汇报.md` | 3.5 KB |  |
 | `docs/N4_target_argument.md` | 3.5 KB |  |
 | `docs/w4_mining_estimate.md` | 3.4 KB |  |
 | `docs/SUBMISSION_RECORD.md` | 3.3 KB |  |
@@ -363,7 +363,7 @@
 | `_coldstart_test/sample_reviews_100.csv` | 37.9 KB |  |
 | `agent_test_input.csv` | 27.9 KB |  |
 
-## 代码（276 项，1.4 MB）
+## 代码（277 项，1.5 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -467,6 +467,7 @@
 | `gen_v2_artifacts.py` | 5.8 KB |  |
 | `precommit_guard.py` | 5.8 KB |  |
 | `verify_ui_and_api.py` | 5.7 KB |  |
+| `exp_b4_human.py` | 5.7 KB |  |
 | `upload_models.py` | 5.7 KB |  |
 | `p0_measure.py` | 5.6 KB |  |
 | `score_types.py` | 5.5 KB |  |
@@ -711,7 +712,7 @@
 | `multi_label_model/` | 256.1 MB | 冻结的多标签归因模型权重（约 256MB），不入 git |
 | `sound_model/` | 256.1 MB | 冻结的二分类模型权重（约 256MB），不入 git |
 
-## 其他（209 项，61.2 MB）
+## 其他（210 项，61.2 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -815,10 +816,10 @@
 | `v2/w6_split_manifest.json` | 1.8 KB |  |
 | `w13_keyword_miss_rate.json` | 1.8 KB |  |
 | `v2/realworld_eval_split.json` | 1.7 KB |  |
+| `_cm6.txt` | 1.7 KB |  |
 | `_cm2.txt` | 1.7 KB |  |
 | `v2/submission_archive.json` | 1.6 KB |  |
 | `v2/exp_a3_multilabel.json` | 1.6 KB |  |
-| `_cm5.txt` | 1.6 KB |  |
 | `v2/w7_calibration.md` | 1.5 KB |  |
 | `v2/w5_final.md` | 1.5 KB |  |
 | `.gitignore` | 1.5 KB |  |
@@ -861,6 +862,7 @@
 | `v2/exp_cv_compare.json` | 0.8 KB |  |
 | `v2/alert_precision_by_threshold.json` | 0.8 KB |  |
 | `v2/scope_summary.json` | 0.7 KB |  |
+| `v2/exp_b4llm_human.json` | 0.7 KB |  |
 | `v2/scope_model_eval.json` | 0.7 KB |  |
 | `v2/b_measure_results.json` | 0.7 KB |  |
 | `v2/recheck_scored.json` | 0.6 KB |  |
