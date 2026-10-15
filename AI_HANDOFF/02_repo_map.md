@@ -1,6 +1,6 @@
 # 文件地图（由 make_ai_handoff.py 自动生成，勿手改）
 
-> 生成时间：2026-10-15 18:20；共 850 个条目；体积单位 KB/MB。
+> 生成时间：2026-10-15 18:31；共 851 个条目；体积单位 KB/MB。
 
 ## 提交物（5 项，44.3 MB）
 
@@ -63,7 +63,7 @@
 | `confidence_tiered.md` | 0.7 KB | 三星补漏置信度分层与中置信剔除记录 |
 | `significance_test.md` | 0.6 KB | Welch t 检验（p=0.000932） |
 
-## 过程与交接文档（164 项，4.9 MB）
+## 过程与交接文档（165 项，4.9 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -99,7 +99,7 @@
 | `docs/gold_set/s5_clean_probe.csv` | 43.6 KB |  |
 | `docs/gold_set/xcat_mini.csv` | 40.9 KB |  |
 | `docs/final_project_review_and_execution_plan.md` | 36.3 KB |  |
-| `docs/demo_uptime_log.md` | 34.3 KB |  |
+| `docs/demo_uptime_log.md` | 34.5 KB |  |
 | `docs/retrospective_and_reflection.md` | 27.9 KB |  |
 | `docs/thesis/02_实验方案.md` | 26.8 KB |  |
 | `docs/gold_set/answer_sheet_s5_control.md` | 25.1 KB |  |
@@ -183,6 +183,7 @@
 | `docs/thesis/10_第二章草稿_相关技术.md` | 4.1 KB |  |
 | `docs/p0_preregistration.md` | 4.1 KB |  |
 | `docs/bus/round-02/s5_receipt_evidence.md` | 4.1 KB |  |
+| `docs/thesis/12_第一章草稿_绪论.md` | 4.0 KB |  |
 | `docs/thesis/09_小论文选题与结构.md` | 3.8 KB |  |
 | `docs/gold_set/clean_pool_disc_items.csv` | 3.6 KB |  |
 | `docs/thesis/06_晨间汇报.md` | 3.6 KB |  |
@@ -842,6 +843,7 @@
 | `v2/p0_accept_v2_clean.json` | 1.1 KB |  |
 | `v2/recheck_operating_points.json` | 1.1 KB |  |
 | `v2/v2_artifacts.template.json` | 1.1 KB |  |
+| `_cmF.txt` | 1.1 KB |  |
 | `v2/w4_strata.json` | 1.0 KB |  |
 | `v2/v3lite_eval_test.json` | 1.0 KB |  |
 | `v2/attribution_scored.json` | 1.0 KB |  |
@@ -853,7 +855,6 @@
 | `v2/w1_eval_model_maxlen512_truncate(max512)_val_v3_test.json` | 0.9 KB |  |
 | `v2/w1_eval_model_maxlen128_segment(seg128_stride64).json` | 0.9 KB |  |
 | `v2/w1_eval_model_maxlen128_truncate(max128).json` | 0.9 KB |  |
-| `_cmE.txt` | 0.9 KB |  |
 | `v2/w1_eval_model_maxlen256_truncate(max256).json` | 0.9 KB |  |
 | `v2/w1_eval_model_maxlen512_truncate(max512).json` | 0.9 KB |  |
 | `v2/w1_eval_maxlen128.json` | 0.9 KB |  |
