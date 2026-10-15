@@ -1,6 +1,6 @@
 # 文件地图（由 make_ai_handoff.py 自动生成，勿手改）
 
-> 生成时间：2026-10-14 23:25；共 825 个条目；体积单位 KB/MB。
+> 生成时间：2026-10-15 15:52；共 836 个条目；体积单位 KB/MB。
 
 ## 提交物（5 项，44.3 MB）
 
@@ -62,7 +62,7 @@
 | `confidence_tiered.md` | 0.7 KB | 三星补漏置信度分层与中置信剔除记录 |
 | `significance_test.md` | 0.6 KB | Welch t 检验（p=0.000932） |
 
-## 过程与交接文档（154 项，4.9 MB）
+## 过程与交接文档（158 项，4.9 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -98,7 +98,7 @@
 | `docs/gold_set/s5_clean_probe.csv` | 43.6 KB |  |
 | `docs/gold_set/xcat_mini.csv` | 40.9 KB |  |
 | `docs/final_project_review_and_execution_plan.md` | 36.3 KB |  |
-| `docs/demo_uptime_log.md` | 30.9 KB |  |
+| `docs/demo_uptime_log.md` | 31.1 KB |  |
 | `docs/retrospective_and_reflection.md` | 27.9 KB |  |
 | `docs/gold_set/answer_sheet_s5_control.md` | 25.1 KB |  |
 | `docs/three_stage_comparison.md` | 21.9 KB |  |
@@ -150,6 +150,7 @@
 | `docs/thesis/00_选题与实验草案.md` | 6.7 KB |  |
 | `docs/taxonomy_three_paths.md` | 6.6 KB |  |
 | `docs/external_sources_register.md` | 6.5 KB |  |
+| `docs/thesis/05_系统设计文档.md` | 6.5 KB |  |
 | `docs/TECH_FREEZE.md` | 6.4 KB |  |
 | `docs/N6_review_risk_list.md` | 6.4 KB |  |
 | `docs/human_gold_set_protocol.md` | 6.3 KB |  |
@@ -215,11 +216,14 @@
 | `docs/bus/TEMPLATE.md` | 1.2 KB |  |
 | `docs/gold_set/human_rulings_kimi.md` | 1.2 KB |  |
 | `docs/bus/availability.json` | 1.1 KB |  |
+| `docs/thesis/competitive_intel_demo.md` | 1.0 KB |  |
 | `docs/coldstart_test.md` | 0.9 KB |  |
 | `docs/gold_set/human_rulings_qwen.md` | 0.9 KB |  |
 | `docs/thesis/tables/human_caliber.md` | 0.8 KB |  |
 | `docs/checklist_version.json` | 0.8 KB |  |
 | `docs/year_split_output.txt` | 0.8 KB | 年份分桶脚本输出原文 |
+| `docs/thesis/monitor_report_2.md` | 0.5 KB |  |
+| `docs/thesis/monitor_report_1.md` | 0.4 KB |  |
 
 ## 演示材料（6 项，18.1 MB）
 
@@ -357,7 +361,7 @@
 | `_coldstart_test/sample_reviews_100.csv` | 37.9 KB |  |
 | `agent_test_input.csv` | 27.9 KB |  |
 
-## 代码（270 项，1.4 MB）
+## 代码（273 项，1.4 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -397,6 +401,7 @@
 | `v2_w7_calibration.py` | 8.9 KB |  |
 | `exp_human_caliber.py` | 8.5 KB |  |
 | `s2_docs.py` | 8.5 KB |  |
+| `thesis_app/competitive_intel.py` | 8.4 KB |  |
 | `make_s1_add100.py` | 8.4 KB |  |
 | `make_attribution_sheet.py` | 8.4 KB |  |
 | `v2_w1_hybrid.py` | 8.4 KB |  |
@@ -455,6 +460,7 @@
 | `recover_meta_fields.py` | 6.0 KB |  |
 | `v2_w1_hybrid_select.py` | 6.0 KB |  |
 | `v2_m0_switch_check.py` | 6.0 KB |  |
+| `thesis_app/monitor.py` | 5.8 KB |  |
 | `gen_v2_artifacts.py` | 5.8 KB |  |
 | `precommit_guard.py` | 5.8 KB |  |
 | `verify_ui_and_api.py` | 5.7 KB |  |
@@ -495,13 +501,13 @@
 | `analyze_s5.py` | 4.3 KB |  |
 | `measure_clean_disc.py` | 4.3 KB |  |
 | `exp_cv_compare.py` | 4.3 KB |  |
+| `safe_commit.py` | 4.2 KB |  |
 | `retime_srt.py` | 4.2 KB |  |
 | `make_thesis_tables.py` | 4.2 KB |  |
 | `score_recheck_full.py` | 4.1 KB |  |
 | `check_external_deps.py` | 4.1 KB |  |
 | `check_brief_alignment.py` | 4.1 KB |  |
 | `score_vocab_test.py` | 4.1 KB |  |
-| `safe_commit.py` | 4.0 KB |  |
 | `tune_per_class_threshold.py` | 4.0 KB |  |
 | `check_docx_build.py` | 4.0 KB |  |
 | `score_xcat_mini.py` | 3.9 KB |  |
@@ -584,6 +590,7 @@
 | `_coldstart_test/audio_gate.py` | 2.1 KB |  |
 | `taxonomy_agg.py` | 2.0 KB |  |
 | `prep_refine.py` | 2.0 KB |  |
+| `_log38.py` | 2.0 KB |  |
 | `merge_review.py` | 2.0 KB |  |
 | `pack_when_free.py` | 1.9 KB |  |
 | `archive_exp.py` | 1.9 KB |  |
@@ -699,7 +706,7 @@
 | `multi_label_model/` | 256.1 MB | 冻结的多标签归因模型权重（约 256MB），不入 git |
 | `sound_model/` | 256.1 MB | 冻结的二分类模型权重（约 256MB），不入 git |
 
-## 其他（203 项，60.8 MB）
+## 其他（207 项，61.2 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -711,6 +718,7 @@
 | `v2/p0_val_notes.jsonl` | 403.6 KB |  |
 | `v2/cv_m_oof.json` | 386.2 KB |  |
 | `v2/cv_mhard_oof.json` | 386.2 KB |  |
+| `v2/cv_mbase_oof.json` | 386.1 KB |  |
 | `v2/cv_b2_oof.json` | 367.4 KB |  |
 | `v2/review_treble.jsonl` | 294.2 KB |  |
 | `v2/transfer_categories.json` | 258.0 KB |  |
@@ -802,6 +810,7 @@
 | `v2/w6_split_manifest.json` | 1.8 KB |  |
 | `w13_keyword_miss_rate.json` | 1.8 KB |  |
 | `v2/realworld_eval_split.json` | 1.7 KB |  |
+| `_cm2.txt` | 1.7 KB |  |
 | `v2/submission_archive.json` | 1.6 KB |  |
 | `v2/exp_a3_multilabel.json` | 1.6 KB |  |
 | `v2/w7_calibration.md` | 1.5 KB |  |
@@ -823,6 +832,7 @@
 | `v2/w4_strata.json` | 1.0 KB |  |
 | `v2/v3lite_eval_test.json` | 1.0 KB |  |
 | `v2/attribution_scored.json` | 1.0 KB |  |
+| `v2/monitor_state.json` | 1.0 KB |  |
 | `v2/head_to_head.json` | 1.0 KB |  |
 | `v2/w1_eval_model_maxlen128_segment(seg128_stride64)_val_v3_test.json` | 0.9 KB |  |
 | `v2/types_model_manifest.json` | 0.9 KB |  |
@@ -889,6 +899,7 @@
 | `v2/w4_summary.json` | 0.2 KB |  |
 | `v2/clean_alert_rate.json` | 0.2 KB |  |
 | `v2/review_longtext_summary.json` | 0.2 KB |  |
+| `v2/cv_mbase_summary.json` | 0.2 KB |  |
 | `v2/review_s6_summary.json` | 0.2 KB |  |
 | `v2/cv_m_summary.json` | 0.2 KB |  |
 | `v2/cv_mhard_summary.json` | 0.2 KB |  |
