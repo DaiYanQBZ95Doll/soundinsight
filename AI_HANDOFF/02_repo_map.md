@@ -1,6 +1,6 @@
 # 文件地图（由 make_ai_handoff.py 自动生成，勿手改）
 
-> 生成时间：2026-10-15 17:01；共 848 个条目；体积单位 KB/MB。
+> 生成时间：2026-10-15 17:15；共 849 个条目；体积单位 KB/MB。
 
 ## 提交物（5 项，44.3 MB）
 
@@ -62,7 +62,7 @@
 | `confidence_tiered.md` | 0.7 KB | 三星补漏置信度分层与中置信剔除记录 |
 | `significance_test.md` | 0.6 KB | Welch t 检验（p=0.000932） |
 
-## 过程与交接文档（160 项，4.9 MB）
+## 过程与交接文档（161 项，4.9 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -98,7 +98,7 @@
 | `docs/gold_set/s5_clean_probe.csv` | 43.6 KB |  |
 | `docs/gold_set/xcat_mini.csv` | 40.9 KB |  |
 | `docs/final_project_review_and_execution_plan.md` | 36.3 KB |  |
-| `docs/demo_uptime_log.md` | 32.4 KB |  |
+| `docs/demo_uptime_log.md` | 32.7 KB |  |
 | `docs/retrospective_and_reflection.md` | 27.9 KB |  |
 | `docs/thesis/02_实验方案.md` | 26.8 KB |  |
 | `docs/gold_set/answer_sheet_s5_control.md` | 25.1 KB |  |
@@ -132,6 +132,7 @@
 | `docs/completeness_audit_round2.md` | 9.3 KB |  |
 | `QWEN_HANDOFF.md` | 9.1 KB |  |
 | `docs/POSTMORTEM.md` | 8.8 KB |  |
+| `docs/thesis/08_第六章草稿_实验与结果.md` | 8.8 KB |  |
 | `docs/process_review_d10.md` | 8.5 KB |  |
 | `docs/bus/round-03/dsh-audit-request.md` | 8.5 KB |  |
 | `docs/legacy_materials_notice.md` | 8.3 KB |  |
@@ -833,8 +834,8 @@
 | `v2/exp_a3_baseline.json` | 1.3 KB |  |
 | `v2/p0_operating_points.json` | 1.2 KB |  |
 | `v2/disc_vs_v2_human.json` | 1.2 KB |  |
+| `_cm8.txt` | 1.2 KB |  |
 | `v2/exp_transfer_human.json` | 1.2 KB |  |
-| `_cm7.txt` | 1.1 KB |  |
 | `v2/disc_eval.json` | 1.1 KB |  |
 | `v2/inscope_reeval.json` | 1.1 KB |  |
 | `v2/w1_seg_threshold.json` | 1.1 KB |  |
