@@ -1,6 +1,6 @@
 # 文件地图（由 make_ai_handoff.py 自动生成，勿手改）
 
-> 生成时间：2026-10-15 17:36；共 851 个条目；体积单位 KB/MB。
+> 生成时间：2026-10-15 17:47；共 848 个条目；体积单位 KB/MB。
 
 ## 提交物（5 项，44.3 MB）
 
@@ -99,7 +99,7 @@
 | `docs/gold_set/s5_clean_probe.csv` | 43.6 KB |  |
 | `docs/gold_set/xcat_mini.csv` | 40.9 KB |  |
 | `docs/final_project_review_and_execution_plan.md` | 36.3 KB |  |
-| `docs/demo_uptime_log.md` | 33.2 KB |  |
+| `docs/demo_uptime_log.md` | 33.5 KB |  |
 | `docs/retrospective_and_reflection.md` | 27.9 KB |  |
 | `docs/thesis/02_实验方案.md` | 26.8 KB |  |
 | `docs/gold_set/answer_sheet_s5_control.md` | 25.1 KB |  |
@@ -366,7 +366,7 @@
 | `_coldstart_test/sample_reviews_100.csv` | 37.9 KB |  |
 | `agent_test_input.csv` | 27.9 KB |  |
 
-## 代码（279 项，1.5 MB）
+## 代码（277 项，1.5 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -600,7 +600,6 @@
 | `_coldstart_test/audio_gate.py` | 2.1 KB |  |
 | `taxonomy_agg.py` | 2.0 KB |  |
 | `prep_refine.py` | 2.0 KB |  |
-| `_log38.py` | 2.0 KB |  |
 | `merge_review.py` | 2.0 KB |  |
 | `pack_when_free.py` | 1.9 KB |  |
 | `archive_exp.py` | 1.9 KB |  |
@@ -613,7 +612,6 @@
 | `_coldstart_test/install.bat` | 1.7 KB |  |
 | `mask_history_secrets.py` | 1.6 KB |  |
 | `prep_quick_split.py` | 1.6 KB |  |
-| `fix_leakcheck.py` | 1.6 KB |  |
 | `config.json` | 1.5 KB |  |
 | `_coldstart_test/config.json` | 1.5 KB |  |
 | `v2_hybrid_selftest.py` | 1.5 KB |  |
@@ -717,7 +715,7 @@
 | `multi_label_model/` | 256.1 MB | 冻结的多标签归因模型权重（约 256MB），不入 git |
 | `sound_model/` | 256.1 MB | 冻结的二分类模型权重（约 256MB），不入 git |
 
-## 其他（211 项，61.2 MB）
+## 其他（210 项，61.2 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -821,7 +819,6 @@
 | `v2/w6_split_manifest.json` | 1.8 KB |  |
 | `w13_keyword_miss_rate.json` | 1.8 KB |  |
 | `v2/realworld_eval_split.json` | 1.7 KB |  |
-| `_cm2.txt` | 1.7 KB |  |
 | `v2/submission_archive.json` | 1.6 KB |  |
 | `v2/exp_a3_multilabel.json` | 1.6 KB |  |
 | `v2/w7_calibration.md` | 1.5 KB |  |
@@ -846,7 +843,6 @@
 | `v2/w4_strata.json` | 1.0 KB |  |
 | `v2/v3lite_eval_test.json` | 1.0 KB |  |
 | `v2/attribution_scored.json` | 1.0 KB |  |
-| `_cmA.txt` | 1.0 KB |  |
 | `v2/head_to_head.json` | 1.0 KB |  |
 | `v2/w1_eval_model_maxlen128_segment(seg128_stride64)_val_v3_test.json` | 0.9 KB |  |
 | `v2/types_model_manifest.json` | 0.9 KB |  |
@@ -854,6 +850,7 @@
 | `v2/w1_eval_model_maxlen256_truncate(max256)_val_v3_test.json` | 0.9 KB |  |
 | `v2/w1_eval_model_maxlen512_truncate(max512)_val_v3_test.json` | 0.9 KB |  |
 | `v2/w1_eval_model_maxlen128_segment(seg128_stride64).json` | 0.9 KB |  |
+| `_cmB.txt` | 0.9 KB |  |
 | `v2/w1_eval_model_maxlen128_truncate(max128).json` | 0.9 KB |  |
 | `v2/w1_eval_model_maxlen256_truncate(max256).json` | 0.9 KB |  |
 | `v2/w1_eval_model_maxlen512_truncate(max512).json` | 0.9 KB |  |

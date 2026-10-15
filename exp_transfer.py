@@ -129,7 +129,7 @@ def phase_train(kind: str, k: int, epochs: int) -> int:
         outdir = os.path.join(HERE, "v2", "model_transfer_hp")
     elif kind == "fewshot":
         tr = list(ts["train"]["hp"]) + few
-        base = os.path.join(HERE, "v2", "model_thesis_hard")       # 从已训全品类模型继续
+        base = os.path.join(HERE, "v2", "model_transfer_hp")        # 从**仅耳机**源域模型继续
         outdir = os.path.join(HERE, "v2", f"model_transfer_few{k}")
     else:
         tr = few
