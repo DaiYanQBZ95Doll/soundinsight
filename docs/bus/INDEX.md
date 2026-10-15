@@ -2,7 +2,7 @@
 
 > **席位可用性**：dsh:可用｜kimi:可用｜qwen:可用
 
-> 生成时刻：2026-10-15 17:15:03｜当前 HEAD `a3f5f80`｜刷新：`python make_bus_index.py`
+> 生成时刻：2026-10-15 17:25:47｜当前 HEAD `3941bd8`｜刷新：`python make_bus_index.py`
 > 协议见 `docs/bus/README.md`；卡片格式见 `docs/bus/TEMPLATE.md`。
 
 ## round-01
@@ -85,13 +85,13 @@
 
 ## ⚠️ 基线落后提示（文件在变，请以最新 HEAD 复核）
 
-- round-01/dsh.md 基线 `483422d` ≠ 当前 `a3f5f80`
-- round-01/kimi.md 基线 `483422d` ≠ 当前 `a3f5f80`
-- round-01/qwen.md 基线 `483422d` ≠ 当前 `a3f5f80`
-- round-02/dsh.md 基线 `?` ≠ 当前 `a3f5f80`
-- round-03/dsh-audit-request.md 基线 `ed8770b` ≠ 当前 `a3f5f80`
-- round-03/dsh-response.md 基线 `?` ≠ 当前 `a3f5f80`
-- round-03/kimi-audit-round03.md 基线 `?` ≠ 当前 `a3f5f80`
-- round-04/dsh-audit-request.md 基线 `3817679` ≠ 当前 `a3f5f80`
-- round-04/dsh-response.md 基线 `?` ≠ 当前 `a3f5f80`
+- round-01/dsh.md 基线 `483422d` ≠ 当前 `3941bd8`
+- round-01/kimi.md 基线 `483422d` ≠ 当前 `3941bd8`
+- round-01/qwen.md 基线 `483422d` ≠ 当前 `3941bd8`
+- round-02/dsh.md 基线 `?` ≠ 当前 `3941bd8`
+- round-03/dsh-audit-request.md 基线 `ed8770b` ≠ 当前 `3941bd8`
+- round-03/dsh-response.md 基线 `?` ≠ 当前 `3941bd8`
+- round-03/kimi-audit-round03.md 基线 `?` ≠ 当前 `3941bd8`
+- round-04/dsh-audit-request.md 基线 `3817679` ≠ 当前 `3941bd8`
+- round-04/dsh-response.md 基线 `?` ≠ 当前 `3941bd8`
 

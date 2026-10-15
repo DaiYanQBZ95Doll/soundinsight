@@ -1,6 +1,6 @@
 # 文件地图（由 make_ai_handoff.py 自动生成，勿手改）
 
-> 生成时间：2026-10-15 17:15；共 849 个条目；体积单位 KB/MB。
+> 生成时间：2026-10-15 17:25；共 850 个条目；体积单位 KB/MB。
 
 ## 提交物（5 项，44.3 MB）
 
@@ -12,7 +12,7 @@
 | `更新世界的锋芒_SoundInsight_Demo.zip` | 109.3 KB |  |
 | `更新世界的锋芒_SoundInsight_复赛作品.docx` | 48.0 KB |  |
 
-## 主文档与模板（14 项，0.1 MB）
+## 主文档与模板（15 项，0.2 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -26,6 +26,7 @@
 | `competition_v2.txt` | 7.0 KB |  |
 | `DEPLOY_GUIDE.md` | 4.2 KB |  |
 | `docs/bus/README.md` | 3.8 KB |  |
+| `docs/thesis/README.md` | 3.7 KB |  |
 | `v2/README.md` | 1.7 KB |  |
 | `deployment/README.md` | 1.4 KB |  |
 | `_coldstart_test/deployment/README.md` | 1.4 KB |  |
@@ -98,7 +99,7 @@
 | `docs/gold_set/s5_clean_probe.csv` | 43.6 KB |  |
 | `docs/gold_set/xcat_mini.csv` | 40.9 KB |  |
 | `docs/final_project_review_and_execution_plan.md` | 36.3 KB |  |
-| `docs/demo_uptime_log.md` | 32.7 KB |  |
+| `docs/demo_uptime_log.md` | 32.9 KB |  |
 | `docs/retrospective_and_reflection.md` | 27.9 KB |  |
 | `docs/thesis/02_实验方案.md` | 26.8 KB |  |
 | `docs/gold_set/answer_sheet_s5_control.md` | 25.1 KB |  |
@@ -834,7 +835,6 @@
 | `v2/exp_a3_baseline.json` | 1.3 KB |  |
 | `v2/p0_operating_points.json` | 1.2 KB |  |
 | `v2/disc_vs_v2_human.json` | 1.2 KB |  |
-| `_cm8.txt` | 1.2 KB |  |
 | `v2/exp_transfer_human.json` | 1.2 KB |  |
 | `v2/disc_eval.json` | 1.1 KB |  |
 | `v2/inscope_reeval.json` | 1.1 KB |  |
@@ -862,6 +862,7 @@
 | `v2/v3liteb_eval_test.json` | 0.9 KB |  |
 | `v2/p0_accept_v1_vs_v2.json` | 0.9 KB |  |
 | `v2/v5_indist.json` | 0.9 KB |  |
+| `_cm9.txt` | 0.8 KB |  |
 | `v2/bias_probe_ids.json` | 0.8 KB |  |
 | `v2/exp_cv_compare.json` | 0.8 KB |  |
 | `v2/alert_precision_by_threshold.json` | 0.8 KB |  |
