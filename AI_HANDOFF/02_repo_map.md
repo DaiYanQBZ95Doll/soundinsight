@@ -1,6 +1,6 @@
 # 文件地图（由 make_ai_handoff.py 自动生成，勿手改）
 
-> 生成时间：2026-10-15 16:14；共 841 个条目；体积单位 KB/MB。
+> 生成时间：2026-10-15 16:29；共 843 个条目；体积单位 KB/MB。
 
 ## 提交物（5 项，44.3 MB）
 
@@ -98,7 +98,7 @@
 | `docs/gold_set/s5_clean_probe.csv` | 43.6 KB |  |
 | `docs/gold_set/xcat_mini.csv` | 40.9 KB |  |
 | `docs/final_project_review_and_execution_plan.md` | 36.3 KB |  |
-| `docs/demo_uptime_log.md` | 31.6 KB |  |
+| `docs/demo_uptime_log.md` | 31.9 KB |  |
 | `docs/retrospective_and_reflection.md` | 27.9 KB |  |
 | `docs/gold_set/answer_sheet_s5_control.md` | 25.1 KB |  |
 | `docs/thesis/02_实验方案.md` | 22.8 KB |  |
@@ -143,6 +143,7 @@
 | `docs/w17_failure_cases.md` | 7.9 KB |  |
 | `docs/gold_set/human_rulings_dsh2.md` | 7.9 KB |  |
 | `docs/joint_review_agenda.md` | 7.8 KB |  |
+| `docs/thesis/05_系统设计文档.md` | 7.3 KB |  |
 | `docs/N5_qna_factbase.md` | 7.1 KB |  |
 | `docs/gold_set/JUDGING.md` | 7.1 KB |  |
 | `docs/N1b_downgrade_narrative.md` | 7.0 KB |  |
@@ -150,7 +151,6 @@
 | `docs/thesis/00_选题与实验草案.md` | 6.7 KB |  |
 | `docs/taxonomy_three_paths.md` | 6.6 KB |  |
 | `docs/external_sources_register.md` | 6.5 KB |  |
-| `docs/thesis/05_系统设计文档.md` | 6.5 KB |  |
 | `docs/TECH_FREEZE.md` | 6.4 KB |  |
 | `docs/N6_review_risk_list.md` | 6.4 KB |  |
 | `docs/human_gold_set_protocol.md` | 6.3 KB |  |
@@ -170,6 +170,7 @@
 | `docs/SoundInsight决赛备战_现状盘点清单.md` | 4.8 KB |  |
 | `docs/v2_gate_verdict.md` | 4.7 KB |  |
 | `docs/w1_longtext_variants.md` | 4.7 KB |  |
+| `docs/thesis/OVERNIGHT_LOG.md` | 4.5 KB |  |
 | `docs/v3lite_filing.md` | 4.5 KB |  |
 | `docs/regrets_and_gaps.md` | 4.5 KB |  |
 | `docs/evidence_index_exp.md` | 4.4 KB |  |
@@ -178,15 +179,14 @@
 | `docs/e2_erratum.md` | 4.2 KB |  |
 | `docs/p0_preregistration.md` | 4.1 KB |  |
 | `docs/bus/round-02/s5_receipt_evidence.md` | 4.1 KB |  |
-| `docs/thesis/OVERNIGHT_LOG.md` | 3.8 KB |  |
 | `docs/gold_set/clean_pool_disc_items.csv` | 3.6 KB |  |
 | `docs/dataset_audit.md` | 3.5 KB | 数据集字段考古 |
 | `docs/M8a_submission_precheck.md` | 3.5 KB |  |
+| `docs/thesis/06_晨间汇报.md` | 3.5 KB |  |
 | `docs/N4_target_argument.md` | 3.5 KB |  |
 | `docs/w4_mining_estimate.md` | 3.4 KB |  |
 | `docs/SUBMISSION_RECORD.md` | 3.3 KB |  |
 | `docs/M3b_judge_access_guide.md` | 3.3 KB |  |
-| `docs/thesis/06_晨间汇报.md` | 3.2 KB |  |
 | `docs/token_and_cost_budget.md` | 3.2 KB |  |
 | `docs/roadshow_slides_corrections.md` | 3.2 KB |  |
 | `docs/N3_calibration_evidence.md` | 3.1 KB |  |
@@ -363,7 +363,7 @@
 | `_coldstart_test/sample_reviews_100.csv` | 37.9 KB |  |
 | `agent_test_input.csv` | 27.9 KB |  |
 
-## 代码（274 项，1.4 MB）
+## 代码（276 项，1.4 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -426,6 +426,7 @@
 | `make_faststart.py` | 7.6 KB |  |
 | `md_to_pdf.py` | 7.6 KB | 主文档 Markdown → PDF（内嵌中文字体） |
 | `s1_filing.py` | 7.5 KB |  |
+| `thesis_app/app.py` | 7.4 KB |  |
 | `w13_keyword_miss_rate.py` | 7.4 KB |  |
 | `v2_w5_cv.py` | 7.4 KB |  |
 | `v2_gate_outside_probe.py` | 7.4 KB |  |
@@ -622,6 +623,7 @@
 | `v2_check_docx.py` | 1.1 KB |  |
 | `v2_w1_token_len.py` | 1.1 KB |  |
 | `prep_neg_review.py` | 1.1 KB |  |
+| `thesis_app/_test_pipeline.py` | 1.1 KB |  |
 | `final_acceptance.py` | 1.1 KB |  |
 | `v2_list_items.py` | 1.0 KB |  |
 | `hashes.py` | 1.0 KB |  |
@@ -816,6 +818,7 @@
 | `_cm2.txt` | 1.7 KB |  |
 | `v2/submission_archive.json` | 1.6 KB |  |
 | `v2/exp_a3_multilabel.json` | 1.6 KB |  |
+| `_cm5.txt` | 1.6 KB |  |
 | `v2/w7_calibration.md` | 1.5 KB |  |
 | `v2/w5_final.md` | 1.5 KB |  |
 | `.gitignore` | 1.5 KB |  |
@@ -824,8 +827,8 @@
 | `v2/exp_cv_compare3.json` | 1.3 KB |  |
 | `v2/p0_accept_scored.json` | 1.3 KB |  |
 | `v2/s5_ids.json` | 1.3 KB |  |
+| `v2/monitor_state.json` | 1.3 KB |  |
 | `v2/p0_operating_points.json` | 1.2 KB |  |
-| `_cm4.txt` | 1.2 KB |  |
 | `v2/disc_vs_v2_human.json` | 1.2 KB |  |
 | `v2/exp_transfer_human.json` | 1.2 KB |  |
 | `v2/disc_eval.json` | 1.1 KB |  |
@@ -837,7 +840,6 @@
 | `v2/w4_strata.json` | 1.0 KB |  |
 | `v2/v3lite_eval_test.json` | 1.0 KB |  |
 | `v2/attribution_scored.json` | 1.0 KB |  |
-| `v2/monitor_state.json` | 1.0 KB |  |
 | `v2/head_to_head.json` | 1.0 KB |  |
 | `v2/w1_eval_model_maxlen128_segment(seg128_stride64)_val_v3_test.json` | 0.9 KB |  |
 | `v2/types_model_manifest.json` | 0.9 KB |  |
