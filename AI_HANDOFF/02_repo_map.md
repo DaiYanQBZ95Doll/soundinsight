@@ -1,6 +1,6 @@
 # 文件地图（由 make_ai_handoff.py 自动生成，勿手改）
 
-> 生成时间：2026-10-15 17:47；共 848 个条目；体积单位 KB/MB。
+> 生成时间：2026-10-15 17:58；共 848 个条目；体积单位 KB/MB。
 
 ## 提交物（5 项，44.3 MB）
 
@@ -25,8 +25,8 @@
 | `competition_v2.md` | 7.0 KB | 初赛版文档 |
 | `competition_v2.txt` | 7.0 KB |  |
 | `DEPLOY_GUIDE.md` | 4.2 KB |  |
+| `docs/thesis/README.md` | 4.0 KB |  |
 | `docs/bus/README.md` | 3.8 KB |  |
-| `docs/thesis/README.md` | 3.7 KB |  |
 | `v2/README.md` | 1.7 KB |  |
 | `deployment/README.md` | 1.4 KB |  |
 | `_coldstart_test/deployment/README.md` | 1.4 KB |  |
@@ -99,7 +99,7 @@
 | `docs/gold_set/s5_clean_probe.csv` | 43.6 KB |  |
 | `docs/gold_set/xcat_mini.csv` | 40.9 KB |  |
 | `docs/final_project_review_and_execution_plan.md` | 36.3 KB |  |
-| `docs/demo_uptime_log.md` | 33.5 KB |  |
+| `docs/demo_uptime_log.md` | 33.7 KB |  |
 | `docs/retrospective_and_reflection.md` | 27.9 KB |  |
 | `docs/thesis/02_实验方案.md` | 26.8 KB |  |
 | `docs/gold_set/answer_sheet_s5_control.md` | 25.1 KB |  |
@@ -850,7 +850,6 @@
 | `v2/w1_eval_model_maxlen256_truncate(max256)_val_v3_test.json` | 0.9 KB |  |
 | `v2/w1_eval_model_maxlen512_truncate(max512)_val_v3_test.json` | 0.9 KB |  |
 | `v2/w1_eval_model_maxlen128_segment(seg128_stride64).json` | 0.9 KB |  |
-| `_cmB.txt` | 0.9 KB |  |
 | `v2/w1_eval_model_maxlen128_truncate(max128).json` | 0.9 KB |  |
 | `v2/w1_eval_model_maxlen256_truncate(max256).json` | 0.9 KB |  |
 | `v2/w1_eval_model_maxlen512_truncate(max512).json` | 0.9 KB |  |
@@ -875,6 +874,7 @@
 | `v2/xcat_by_category.json` | 0.5 KB |  |
 | `v2/exp_mhard_test_metrics.json` | 0.5 KB |  |
 | `v2/v3lite_assertion.json` | 0.5 KB |  |
+| `_cmC.txt` | 0.5 KB |  |
 | `v2/exp_mbase_test_metrics.json` | 0.5 KB |  |
 | `difficulty_stratification.json` | 0.5 KB |  |
 | `v2/exp_b1_test_metrics.json` | 0.5 KB |  |
