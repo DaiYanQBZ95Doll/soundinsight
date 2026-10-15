@@ -1,6 +1,6 @@
 # 文件地图（由 make_ai_handoff.py 自动生成，勿手改）
 
-> 生成时间：2026-10-15 16:44；共 845 个条目；体积单位 KB/MB。
+> 生成时间：2026-10-15 17:01；共 848 个条目；体积单位 KB/MB。
 
 ## 提交物（5 项，44.3 MB）
 
@@ -98,9 +98,9 @@
 | `docs/gold_set/s5_clean_probe.csv` | 43.6 KB |  |
 | `docs/gold_set/xcat_mini.csv` | 40.9 KB |  |
 | `docs/final_project_review_and_execution_plan.md` | 36.3 KB |  |
-| `docs/demo_uptime_log.md` | 32.2 KB |  |
+| `docs/demo_uptime_log.md` | 32.4 KB |  |
 | `docs/retrospective_and_reflection.md` | 27.9 KB |  |
-| `docs/thesis/02_实验方案.md` | 25.7 KB |  |
+| `docs/thesis/02_实验方案.md` | 26.8 KB |  |
 | `docs/gold_set/answer_sheet_s5_control.md` | 25.1 KB |  |
 | `docs/three_stage_comparison.md` | 21.9 KB |  |
 | `docs/project_full_record.md` | 21.6 KB | 初赛→复赛全流程记录 |
@@ -220,8 +220,8 @@
 | `docs/bus/availability.json` | 1.1 KB |  |
 | `docs/thesis/competitive_intel_demo.md` | 1.0 KB |  |
 | `docs/coldstart_test.md` | 0.9 KB |  |
+| `docs/thesis/tables/human_caliber.md` | 0.9 KB |  |
 | `docs/gold_set/human_rulings_qwen.md` | 0.9 KB |  |
-| `docs/thesis/tables/human_caliber.md` | 0.8 KB |  |
 | `docs/checklist_version.json` | 0.8 KB |  |
 | `docs/year_split_output.txt` | 0.8 KB | 年份分桶脚本输出原文 |
 | `docs/thesis/monitor_report_2.md` | 0.5 KB |  |
@@ -363,7 +363,7 @@
 | `_coldstart_test/sample_reviews_100.csv` | 37.9 KB |  |
 | `agent_test_input.csv` | 27.9 KB |  |
 
-## 代码（277 项，1.5 MB）
+## 代码（279 项，1.5 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -488,8 +488,10 @@
 | `fix_ppt_threshold.py` | 4.8 KB |  |
 | `check_generation_consistency.py` | 4.8 KB |  |
 | `exp_b3_bigger.py` | 4.7 KB |  |
+| `run_thesis_experiments.py` | 4.7 KB |  |
 | `eval_v5.py` | 4.7 KB |  |
 | `xcat_train.py` | 4.7 KB |  |
+| `make_thesis_tables.py` | 4.6 KB |  |
 | `make_video_assets.py` | 4.6 KB |  |
 | `fix_clean_alerts_notes.py` | 4.5 KB |  |
 | `v2_record_incident.py` | 4.5 KB |  |
@@ -507,8 +509,8 @@
 | `measure_clean_disc.py` | 4.3 KB |  |
 | `exp_cv_compare.py` | 4.3 KB |  |
 | `safe_commit.py` | 4.2 KB |  |
+| `exp_a3_baseline.py` | 4.2 KB |  |
 | `retime_srt.py` | 4.2 KB |  |
-| `make_thesis_tables.py` | 4.2 KB |  |
 | `score_recheck_full.py` | 4.1 KB |  |
 | `check_external_deps.py` | 4.1 KB |  |
 | `check_brief_alignment.py` | 4.1 KB |  |
@@ -712,7 +714,7 @@
 | `multi_label_model/` | 256.1 MB | 冻结的多标签归因模型权重（约 256MB），不入 git |
 | `sound_model/` | 256.1 MB | 冻结的二分类模型权重（约 256MB），不入 git |
 
-## 其他（210 项，61.2 MB）
+## 其他（211 项，61.2 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -816,7 +818,6 @@
 | `v2/w6_split_manifest.json` | 1.8 KB |  |
 | `w13_keyword_miss_rate.json` | 1.8 KB |  |
 | `v2/realworld_eval_split.json` | 1.7 KB |  |
-| `_cm6.txt` | 1.7 KB |  |
 | `_cm2.txt` | 1.7 KB |  |
 | `v2/submission_archive.json` | 1.6 KB |  |
 | `v2/exp_a3_multilabel.json` | 1.6 KB |  |
@@ -829,9 +830,11 @@
 | `v2/p0_accept_scored.json` | 1.3 KB |  |
 | `v2/s5_ids.json` | 1.3 KB |  |
 | `v2/monitor_state.json` | 1.3 KB |  |
+| `v2/exp_a3_baseline.json` | 1.3 KB |  |
 | `v2/p0_operating_points.json` | 1.2 KB |  |
 | `v2/disc_vs_v2_human.json` | 1.2 KB |  |
 | `v2/exp_transfer_human.json` | 1.2 KB |  |
+| `_cm7.txt` | 1.1 KB |  |
 | `v2/disc_eval.json` | 1.1 KB |  |
 | `v2/inscope_reeval.json` | 1.1 KB |  |
 | `v2/w1_seg_threshold.json` | 1.1 KB |  |

@@ -32,6 +32,12 @@ def human_table() -> None:
             v = hm[k]
             md.append(f"| {k} | {v['acc']*100:.1f}% | {v['P']*100:.1f}% | {v['R']*100:.1f}% | "
                       f"**{v['F1']*100:.1f}%** |")
+    # LLM 在人工真值上的表现（B4，来自 exp_b4llm_human.json；不受循环性影响）
+    p3 = os.path.join(HERE, "v2", "exp_b4llm_human.json")
+    if os.path.isfile(p3):
+        b4 = json.load(open(p3, encoding="utf-8"))["B4_zeroshot"]
+        md.append(f"| **B4 LLM 零样本** | **{b4['acc']*100:.1f}%** | {b4['P']*100:.1f}% | "
+                  f"{b4['R']*100:.1f}% | **{b4['F1']*100:.1f}%** |")
     md += ["", "## 三方标签一致性（Cohen's κ）", "",
            "| 对比 | 一致率 | κ |", "|---|---|---|"]
     for k, label in (("human_vs_v2llm", "人工 vs v2-LLM"), ("human_vs_v1", "人工 vs v1"),
