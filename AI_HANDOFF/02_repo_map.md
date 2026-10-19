@@ -1,6 +1,6 @@
 # 文件地图（由 make_ai_handoff.py 自动生成，勿手改）
 
-> 生成时间：2026-10-15 18:31；共 851 个条目；体积单位 KB/MB。
+> 生成时间：2026-10-19 11:27；共 856 个条目；体积单位 KB/MB。
 
 ## 提交物（5 项，44.3 MB）
 
@@ -63,7 +63,7 @@
 | `confidence_tiered.md` | 0.7 KB | 三星补漏置信度分层与中置信剔除记录 |
 | `significance_test.md` | 0.6 KB | Welch t 检验（p=0.000932） |
 
-## 过程与交接文档（165 项，4.9 MB）
+## 过程与交接文档（166 项，4.9 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -99,7 +99,7 @@
 | `docs/gold_set/s5_clean_probe.csv` | 43.6 KB |  |
 | `docs/gold_set/xcat_mini.csv` | 40.9 KB |  |
 | `docs/final_project_review_and_execution_plan.md` | 36.3 KB |  |
-| `docs/demo_uptime_log.md` | 34.5 KB |  |
+| `docs/demo_uptime_log.md` | 34.8 KB |  |
 | `docs/retrospective_and_reflection.md` | 27.9 KB |  |
 | `docs/thesis/02_实验方案.md` | 26.8 KB |  |
 | `docs/gold_set/answer_sheet_s5_control.md` | 25.1 KB |  |
@@ -223,6 +223,7 @@
 | `docs/thesis/tables/exp_results.md` | 1.3 KB |  |
 | `docs/bus/TEMPLATE.md` | 1.2 KB |  |
 | `docs/gold_set/human_rulings_kimi.md` | 1.2 KB |  |
+| `docs/job_scout/2026-10-19.md` | 1.1 KB |  |
 | `docs/bus/availability.json` | 1.1 KB |  |
 | `docs/thesis/competitive_intel_demo.md` | 1.0 KB |  |
 | `docs/coldstart_test.md` | 0.9 KB |  |
@@ -341,7 +342,7 @@
 | `llm_qwen_metrics.json` | 1.0 KB |  |
 | `learning_curve_results.json` | 0.4 KB |  |
 
-## 数据（23 项，310.7 MB）
+## 数据（24 项，310.7 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -368,8 +369,9 @@
 | `sample_reviews_100.csv` | 37.9 KB |  |
 | `_coldstart_test/sample_reviews_100.csv` | 37.9 KB |  |
 | `agent_test_input.csv` | 27.9 KB |  |
+| `v2/job_scout_items.csv` | 5.9 KB |  |
 
-## 代码（277 项，1.5 MB）
+## 代码（278 项，1.5 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -431,6 +433,7 @@
 | `exp_b4_llm.py` | 7.7 KB |  |
 | `make_faststart.py` | 7.6 KB |  |
 | `md_to_pdf.py` | 7.6 KB | 主文档 Markdown → PDF（内嵌中文字体） |
+| `job_scout.py` | 7.5 KB |  |
 | `s1_filing.py` | 7.5 KB |  |
 | `thesis_app/app.py` | 7.4 KB |  |
 | `w13_keyword_miss_rate.py` | 7.4 KB |  |
@@ -718,7 +721,7 @@
 | `multi_label_model/` | 256.1 MB | 冻结的多标签归因模型权重（约 256MB），不入 git |
 | `sound_model/` | 256.1 MB | 冻结的二分类模型权重（约 256MB），不入 git |
 
-## 其他（210 项，61.2 MB）
+## 其他（212 项，61.2 MB）
 
 | 文件 | 大小 | 用途 |
 |---|---|---|
@@ -822,12 +825,15 @@
 | `v2/w6_split_manifest.json` | 1.8 KB |  |
 | `w13_keyword_miss_rate.json` | 1.8 KB |  |
 | `v2/realworld_eval_split.json` | 1.7 KB |  |
+| `v2/job_scout_import_sample.json` | 1.6 KB |  |
 | `v2/submission_archive.json` | 1.6 KB |  |
 | `v2/exp_a3_multilabel.json` | 1.6 KB |  |
 | `v2/w7_calibration.md` | 1.5 KB |  |
 | `v2/w5_final.md` | 1.5 KB |  |
 | `.gitignore` | 1.5 KB |  |
+| `v2/job_scout_state.json` | 1.5 KB |  |
 | `v2/ai_scope_classification.json` | 1.4 KB |  |
+| `_cmG.txt` | 1.4 KB |  |
 | `v2/w2_perclass_thresholds.md` | 1.4 KB |  |
 | `v2/exp_cv_compare3.json` | 1.3 KB |  |
 | `v2/p0_accept_scored.json` | 1.3 KB |  |
@@ -843,7 +849,6 @@
 | `v2/p0_accept_v2_clean.json` | 1.1 KB |  |
 | `v2/recheck_operating_points.json` | 1.1 KB |  |
 | `v2/v2_artifacts.template.json` | 1.1 KB |  |
-| `_cmF.txt` | 1.1 KB |  |
 | `v2/w4_strata.json` | 1.0 KB |  |
 | `v2/v3lite_eval_test.json` | 1.0 KB |  |
 | `v2/attribution_scored.json` | 1.0 KB |  |
