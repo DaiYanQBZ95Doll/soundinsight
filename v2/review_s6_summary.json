@@ -1,0 +1,11 @@
+{
+  "layer": "s6",
+  "pool": 700,
+  "done": 700,
+  "ok": 700,
+  "fail": 0,
+  "prompt_tokens": 187504,
+  "completion_tokens": 17506,
+  "elapsed_sec": 49.1,
+  "cost_usd_est": 0.0699
+}

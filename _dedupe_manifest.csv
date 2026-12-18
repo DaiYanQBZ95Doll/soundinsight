@@ -1,0 +1,46 @@
+﻿relative_path,bytes,class,reason,identical_copy_kept_at
+docs/gold_set/review_notes.md.bak-20261002-164300,450418,B-copy,与仍在的 docs/gold_set/review_notes.md 逐字节相同（该备份无额外信息）,docs/gold_set/review_notes.md
+docs/gold_set/review_notes.md.bak-20261002-164234,450418,B-copy,与仍在的 docs/gold_set/review_notes.md 逐字节相同,docs/gold_set/review_notes.md
+docs/gold_set/review_notes.md.bak-20261002-164244,450418,B-copy,与仍在的 docs/gold_set/review_notes.md 逐字节相同,docs/gold_set/review_notes.md
+docs/gold_set/answer_sheet.md.bak-20261002-164234,447397,B-copy,与仍在的 docs/gold_set/answer_sheet.md.bak-20261002-164300 逐字节相同,docs/gold_set/answer_sheet.md.bak-20261002-164300
+docs/gold_set/answer_sheet.md.bak-20261002-164244,447397,B-copy,与仍在的 docs/gold_set/answer_sheet.md.bak-20261002-164300 逐字节相同,docs/gold_set/answer_sheet.md.bak-20261002-164300
+docs/gold_set/assisted_worksheet.csv.bak-20261002-164234,411346,B-copy,与仍在的 docs/gold_set/assisted_worksheet.csv.bak-20261002-164300 逐字节相同,docs/gold_set/assisted_worksheet.csv.bak-20261002-164300
+docs/gold_set/assisted_worksheet.csv.bak-20261002-164244,411346,B-copy,与仍在的 docs/gold_set/assisted_worksheet.csv.bak-20261002-164300 逐字节相同,docs/gold_set/assisted_worksheet.csv.bak-20261002-164300
+__pycache__/check_doc_numbers.cpython-313.pyc,80891,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/check_doc_numbers.cpython-312.pyc,79136,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/build_finals_appendix.cpython-312.pyc,37747,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/apply_human_rulings.cpython-312.pyc,33226,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/v2_meta_analysis.cpython-312.pyc,31238,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/make_gold_set_notes.cpython-312.pyc,26558,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/v2_w1_longtext.cpython-312.pyc,19546,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/v2_w4_mine.cpython-312.pyc,18029,A-bytecode,Python 字节码缓存，可重新生成,
+_coldstart_test/__pycache__/report_builder.cpython-312.pyc,16026,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/report_builder.cpython-312.pyc,16010,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/make_ai_handoff.cpython-312.pyc,15494,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/rulings_io.cpython-312.pyc,15400,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/demo_sound_v2.cpython-312.pyc,15295,A-bytecode,Python 字节码缓存，可重新生成,
+thesis_app/__pycache__/competitive_intel.cpython-312.pyc,14958,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/build_finals_content.cpython-312.pyc,14558,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/v2_w1_hybrid.cpython-312.pyc,14017,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/scope_classify.cpython-312.pyc,13912,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/exp_b4_llm.cpython-312.pyc,12798,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/realworld_eval.cpython-312.pyc,12523,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/make_faststart.cpython-312.pyc,12445,A-bytecode,Python 字节码缓存，可重新生成,
+thesis_app/__pycache__/app.cpython-312.pyc,12407,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/pack_final.cpython-312.pyc,11582,A-bytecode,Python 字节码缓存，可重新生成,
+_coldstart_test/__pycache__/predict_core.cpython-312.pyc,11444,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/predict_core.cpython-312.pyc,11428,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/build_submission.cpython-312.pyc,11132,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/make_gold_set.cpython-312.pyc,10600,A-bytecode,Python 字节码缓存，可重新生成,
+thesis_app/__pycache__/monitor.cpython-312.pyc,10008,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/score_retest.cpython-312.pyc,8638,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/fix_ppt_threshold.cpython-312.pyc,6449,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/check_brief_alignment.cpython-312.pyc,6164,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/exp_b1_rules.cpython-312.pyc,5035,A-bytecode,Python 字节码缓存，可重新生成,
+_coldstart_test/__pycache__/types_helper.cpython-312.pyc,5025,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/types_helper.cpython-312.pyc,5009,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/pack_when_free.cpython-312.pyc,2831,A-bytecode,Python 字节码缓存，可重新生成,
+_coldstart_test/__pycache__/audio_gate.cpython-312.pyc,2737,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/audio_gate.cpython-312.pyc,2721,A-bytecode,Python 字节码缓存，可重新生成,
+_coldstart_test/__pycache__/text_utils.cpython-312.pyc,1393,A-bytecode,Python 字节码缓存，可重新生成,
+__pycache__/text_utils.cpython-312.pyc,1377,A-bytecode,Python 字节码缓存，可重新生成,

@@ -1,0 +1,9 @@
+{
+  "n_sample": 20000,
+  "ok": 19960,
+  "fail": 0,
+  "minutes": 25.1,
+  "usd": 2.9661,
+  "prompt_tokens": 8511656,
+  "completion_tokens": 607220
+}

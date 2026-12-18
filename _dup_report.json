@@ -1,0 +1,772 @@
+{
+ "root": "C:\\deepseek-harness-master\\soundinsight",
+ "n_files": 1579,
+ "n_groups": 156,
+ "n_redundant_copies": 294,
+ "reclaimable_bytes": 2791772140,
+ "partial_fingerprint": [],
+ "groups": {
+  "2874:a8fb486335ca5ecd51243dff0c97d53f": [
+   "a4_mid_remove.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/a4_mid_remove.py"
+  ],
+  "2223:65bc14bb57b9118a398b1874a46ffaca": [
+   "ablation_summary.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/ablation_summary.py"
+  ],
+  "8374:5252068b931be9270fc43fe5da68b344": [
+   "ablation_train.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/ablation_train.py"
+  ],
+  "1893:452040ef54646eaec41d227bdaa48e53": [
+   "_coldstart_test/api_server.py",
+   "api_server.py"
+  ],
+  "2643:a5cc34a8c0c64319ae1a6360944031f5": [
+   "apply_mid_demotion.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/apply_mid_demotion.py"
+  ],
+  "84867:6f98af65ab58d19b480882aa8beb2ccc": [
+   "architecture.png",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/architecture.png"
+  ],
+  "2402:00d773212fbc10be604f3de313ff1a2e": [
+   "arch_diagram.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/arch_diagram.py"
+  ],
+  "2112:63ee35af0fd91a88509ed2f2dff59f27": [
+   "_coldstart_test/audio_gate.py",
+   "audio_gate.py"
+  ],
+  "3622:fe75e322df8a3619347ed2772c279307": [
+   "baseline_cv.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/baseline_cv.py"
+  ],
+  "2112:416d9a4646a6b08cb60914b43b123ed3": [
+   "batch_check.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/batch_check.py"
+  ],
+  "58457:ef8665c091084df75cc882480ebc49f7": [
+   "calibration_curve.png",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/calibration_curve.png"
+  ],
+  "1273:bc9108332484e6c4e8cad3bf921a8b0b": [
+   "calibration_eval.md",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/calibration_eval.md"
+  ],
+  "3025:3bbff8cbda0fedee0bd6b507ac753ce2": [
+   "calibration_eval.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/calibration_eval.py"
+  ],
+  "712:e14ea66c2a80a0a08c0f3e647226f16c": [
+   "confidence_tiered.md",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/confidence_tiered.md"
+  ],
+  "1562:fbf9093020fd44b098c44ea71e84920d": [
+   "_coldstart_test/config.json",
+   "config.json"
+  ],
+  "39704:0dcb4eed9556e1da38e3846ecae93699": [
+   "confusion_matrix.png",
+   "exp06_最终二分类模型/confusion_matrix.png",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/confusion_matrix.png"
+  ],
+  "43030:5e9f0bab60de151a8da64ede7be0dfa0": [
+   "_coldstart_test/demo_output.png",
+   "demo_output.png",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/demo_output.png"
+  ],
+  "2124:c65749c3bf2567827998b532dfa1b30c": [
+   "_coldstart_test/demo_sound.py",
+   "demo_sound.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/demo_sound.py"
+  ],
+  "11167:8bdef03c5fec9e3e96122a3062c91e73": [
+   "_coldstart_test/demo_sound_v2.py",
+   "demo_sound_v2.py"
+  ],
+  "3045:c59a34214cb2710687a7e27c32e3db59": [
+   "deploy_check.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/deploy_check.py"
+  ],
+  "5537:76c6cc30ea759a1ee4b7ac7b8abbccb7": [
+   "distilbert_cv.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/distilbert_cv.py"
+  ],
+  "3677:4700131a5e9cd6c837f0dc31f67500a1": [
+   "distilbert_vs_llm.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/distilbert_vs_llm.py"
+  ],
+  "3513:06e9ca147caea7366d7ad8b2e04ab5a5": [
+   "_coldstart_test/download_models.py",
+   "download_models.py"
+  ],
+  "3242:f452ca601e93b76224393c3c7e1cb291": [
+   "_coldstart_test/edge_cases.md",
+   "edge_cases.md",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/edge_cases.md",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/edge_cases.md"
+  ],
+  "5710:a7dbd7c2c3af95b271fa557e7d7fbd55": [
+   "edge_case_benchmark.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/edge_case_benchmark.py"
+  ],
+  "3657:8c9dc6978dcbc91f58e51403e7c1c600": [
+   "extend_data.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/extend_data.py"
+  ],
+  "6646:e2f579444aeb10e77825e4bc820cbe64": [
+   "fetch_electronics.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/fetch_electronics.py"
+  ],
+  "1094:8d4f4a91a91d704040a8d9a1f02c945a": [
+   "final_acceptance.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/final_acceptance.py"
+  ],
+  "2775:6d9c3bce43820857b9c302f633f9b943": [
+   "fix_ppt_roles.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/fix_ppt_roles.py"
+  ],
+  "26931:690c7fb26e1ae8872616ef956584f68d": [
+   "human_review_50.csv",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/human_review_50.csv"
+  ],
+  "9639:dd62de3cfd4b95c734975c5f76d135a9": [
+   "human_review_conf30.csv",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/human_review_conf30.csv"
+  ],
+  "7310:d5c552791acdcee303ab8d14b109e7af": [
+   "human_review_noise16.csv",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/human_review_noise16.csv"
+  ],
+  "3298:b75136ce6f8c5415edc05ce4e063f1aa": [
+   "_coldstart_test/insight_report_v2_en.md",
+   "insight_report_v2_en.md"
+  ],
+  "1715:4db8c3c14f7177f086e9d1197fb33535": [
+   "_coldstart_test/install.bat",
+   "install.bat",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/install.bat"
+  ],
+  "40108627:114d34f8fcb2c660f43623c58be8693a": [
+   "exp03_LLM复核与标签清洗/labeled_llm.csv",
+   "labeled_llm_before_treble.csv"
+  ],
+  "2347:6ea7ac4ee90dec28322259bc4cd1ed1e": [
+   "label_final.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/label_final.py"
+  ],
+  "2398:e5bf42bea17b70d1b1575136877396b6": [
+   "label_v3.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/label_v3.py"
+  ],
+  "3957:9b3ef227d8bcd6264441f63f7339f5c2": [
+   "length_bucket_eval.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/length_bucket_eval.py"
+  ],
+  "1094:7c12667cbde8980b05d6052eaeecb875": [
+   "llm_eval_metrics.json",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/llm_eval_metrics.json"
+  ],
+  "4661:293af948c9611896188b27fab9ec9391": [
+   "llm_eval_metrics.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/llm_eval_metrics.py"
+  ],
+  "1064:b9420d7b628595d1d959e88491544a20": [
+   "llm_qwen_metrics.json",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/llm_qwen_metrics.json"
+  ],
+  "3234:553341197f22c28403990b57d40969d6": [
+   "llm_qwen_metrics.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/llm_qwen_metrics.py"
+  ],
+  "3869:4545663122829d63476ccec6ccfda776": [
+   "merge_refine.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/merge_refine.py"
+  ],
+  "2000:bac6d29114a42fdc3d54fbda3d6ea27e": [
+   "merge_review.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/merge_review.py"
+  ],
+  "1419:8c6bc022e7c3b2ab8393713b57ddb8aa": [
+   "merge_three_star.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/merge_three_star.py"
+  ],
+  "1745:010b55a2ad16e6e0ed438da1bf80a874": [
+   "miss_rate.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/miss_rate.py"
+  ],
+  "5140:7125ee7dcc7f1ceb33d051f737087754": [
+   "MODEL_CARD.md",
+   "_coldstart_test/MODEL_CARD.md"
+  ],
+  "230:5b63ad2cebdc0986530657d9ab872613": [
+   "_coldstart_test/model_hashes.json",
+   "model_hashes.json"
+  ],
+  "11947:028c7dc4cf479c2fbf8983642df16460": [
+   "exp03_LLM复核与标签清洗/neg_review_result.jsonl",
+   "neg_review_result.jsonl"
+  ],
+  "8106:5c180ce241484bfa6f3ac517e8f35bf1": [
+   "_coldstart_test/predict_core.py",
+   "predict_core.py"
+  ],
+  "1272:cb57eb6d03cb596921576c1218d289d2": [
+   "prep_err_taxonomy.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/prep_err_taxonomy.py"
+  ],
+  "1157:171dd43cc3600ee961bf7d38ed119e83": [
+   "prep_neg_review.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/prep_neg_review.py"
+  ],
+  "1661:d856df6264dc62dcf08c032beebce027": [
+   "prep_quick_split.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/prep_quick_split.py"
+  ],
+  "2039:337ce5ce2054b4873ea9445f3a90e0c5": [
+   "prep_refine.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/prep_refine.py"
+  ],
+  "1026:68a197fba201405df985bde78a3e54f0": [
+   "prep_review_input.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/prep_review_input.py"
+  ],
+  "948:9e26641cd7a277cfb460ec6920f358d5": [
+   "prep_three_star.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/prep_three_star.py"
+  ],
+  "38575:6e36e66812e8bac7199d4135d7f6d065": [
+   "pr_curve.png",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/pr_curve.png"
+  ],
+  "2348:0fc065ca6b70159e6a0fc475f3f57070": [
+   "pr_curve.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/pr_curve.py"
+  ],
+  "14131:2d5bcbb54ae1b6343053f0396ab6bab7": [
+   "_coldstart_test/report_builder.py",
+   "report_builder.py"
+  ],
+  "939:926a0670d8f2b86acd11e6028640a729": [
+   "_coldstart_test/requirements.txt",
+   "requirements.txt"
+  ],
+  "2309:48c9401e1cb45622040034547b76aa66": [
+   "restore_timestamps.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/restore_timestamps.py"
+  ],
+  "4947:d33867ecc31988ade9ceed0349c733ed": [
+   "results_summary.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/results_summary.py"
+  ],
+  "63570:b2ff30bfff9069b4807ce3aac1bb74e0": [
+   "exp03_LLM复核与标签清洗/review_result.jsonl",
+   "review_result.jsonl"
+  ],
+  "38823:9deca9a208af2d63eaf144e40ae8fb98": [
+   "_coldstart_test/sample_reviews_100.csv",
+   "sample_reviews_100.csv"
+  ],
+  "10307:c0f11108d869bbd2f6ae7ddb00ef4f61": [
+   "_coldstart_test/soundinsight_agent.py",
+   "soundinsight_agent.py"
+  ],
+  "2995:1fca0af4de54159d8d68cfae1bc31fe5": [
+   "svm_ttest.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/svm_ttest.py"
+  ],
+  "2081:9a1e3bcc82450450efa83f10fad64210": [
+   "taxonomy_agg.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/taxonomy_agg.py"
+  ],
+  "3952:1ea47155b009b2a4566b07b64ca6e919": [
+   "test_model.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/test_model.py"
+  ],
+  "1472:d351b4334b1f6184113778ae408136e7": [
+   "_coldstart_test/text_utils.py",
+   "text_utils.py"
+  ],
+  "51722:0e4a4f3321f46fea30f535cd791bf715": [
+   "exp03_LLM复核与标签清洗/three_star_result.jsonl",
+   "three_star_result.jsonl"
+  ],
+  "2277:3024b16595f0f60d849becf1dd3a837c": [
+   "throughput_bench.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/throughput_bench.py"
+  ],
+  "898:24a7714697659c7b400b170ffe0b756a": [
+   "throughput_eval.md",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/throughput_eval.md"
+  ],
+  "939:a4472231b619c35f8b99ff61c8ab6902": [
+   "exp06_最终二分类模型/training_output.txt",
+   "training_output.txt"
+  ],
+  "5371:23f606905ee4eba0516ea7311d42d21d": [
+   "train_final.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/train_final.py"
+  ],
+  "3845:9a430441c5f78bd75aec7f96985d468a": [
+   "train_multilabel.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/train_multilabel.py"
+  ],
+  "5346:1d98e533cd070cfc2aa3f01bf5d58638": [
+   "train_roberta_quick.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/train_roberta_quick.py"
+  ],
+  "7996:202ffc04c066e9bf6c30dd01095c6c4e": [
+   "train_sound_model.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/train_sound_model.py"
+  ],
+  "80009:c7553314dd88d59c3ef7072c4e73a8c4": [
+   "trend_over_time.png",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/trend_over_time.png"
+  ],
+  "2382:314a00f4b5a06d13c3813d634e980abf": [
+   "trend_over_time.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/trend_over_time.py"
+  ],
+  "2713:099c40095efec8523bf82e44fadf3856": [
+   "_coldstart_test/types_helper.py",
+   "types_helper.py"
+  ],
+  "2658:237b32ac62c7760cf6b1cb1793d8121e": [
+   "user_scenarios.md",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/user_scenarios.md"
+  ],
+  "2401:58e0efd765896ef32db3f0a3944c0bdd": [
+   "val_pred_dump.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/val_pred_dump.py"
+  ],
+  "1521:18b6cdd275210a8ab6a8abe39ebd34b9": [
+   "verify_download_urls.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/verify_download_urls.py"
+  ],
+  "2740:31aa2e5d4edd765c73fb987f69a2d07f": [
+   "year_split_eval.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/year_split_eval.py"
+  ],
+  "0:d41d8cd98f00b204e9800998ecf8427e": [
+   ".git/logs/refs/remotes/gitcode/HEAD",
+   "_l1.log",
+   "_mbase.log"
+  ],
+  "215103:07ae661eb49d62cb3006f6698078f640": [
+   "更新世界的锋芒_SoundInsight_复赛作品.pdf",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_复赛作品.pdf"
+  ],
+  "48375526:6f5ade1146470c372e2a43f7c04b8500": [
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_演示视频.mp4",
+   "更新世界的锋芒_SoundInsight_演示视频.mp4"
+  ],
+  "73:a0a7c3fff21f2aea3cfa1d0316dd816c": [
+   ".git/description",
+   ".ms_upload_tmp/repo/.git/description",
+   ".ms_upload_tmp/studio/.git/description",
+   "deployment/.git/description"
+  ],
+  "478:ce562e08d8098926a3862fc6e7905199": [
+   ".git/hooks/applypatch-msg.sample",
+   ".ms_upload_tmp/repo/.git/hooks/applypatch-msg.sample",
+   ".ms_upload_tmp/studio/.git/hooks/applypatch-msg.sample",
+   "deployment/.git/hooks/applypatch-msg.sample"
+  ],
+  "1972:e0b5b08e209fa15f48d796e8976bc42b": [
+   ".git/hooks/commit-msg.sample",
+   ".ms_upload_tmp/repo/.git/hooks/commit-msg.sample",
+   ".ms_upload_tmp/studio/.git/hooks/commit-msg.sample",
+   "deployment/.git/hooks/commit-msg.sample"
+  ],
+  "4611:5c90c1740b0cacecb469934e16fe8cb6": [
+   ".git/hooks/fsmonitor-watchman.sample",
+   ".ms_upload_tmp/repo/.git/hooks/fsmonitor-watchman.sample",
+   ".ms_upload_tmp/studio/.git/hooks/fsmonitor-watchman.sample",
+   "deployment/.git/hooks/fsmonitor-watchman.sample"
+  ],
+  "189:2b7ea5cee3c49ff53d41e00785eb974c": [
+   ".git/hooks/post-update.sample",
+   ".ms_upload_tmp/repo/.git/hooks/post-update.sample",
+   ".ms_upload_tmp/studio/.git/hooks/post-update.sample",
+   "deployment/.git/hooks/post-update.sample"
+  ],
+  "424:054f9ffb8bfe04a599751cc757226dda": [
+   ".git/hooks/pre-applypatch.sample",
+   ".ms_upload_tmp/repo/.git/hooks/pre-applypatch.sample",
+   ".ms_upload_tmp/studio/.git/hooks/pre-applypatch.sample",
+   "deployment/.git/hooks/pre-applypatch.sample"
+  ],
+  "1649:5029bfab85b1c39281aa9697379ea444": [
+   ".git/hooks/pre-commit.sample",
+   ".ms_upload_tmp/repo/.git/hooks/pre-commit.sample",
+   ".ms_upload_tmp/studio/.git/hooks/pre-commit.sample",
+   "deployment/.git/hooks/pre-commit.sample"
+  ],
+  "416:39cb268e2a85d436b9eb6f47614c3cbc": [
+   ".git/hooks/pre-merge-commit.sample",
+   ".ms_upload_tmp/repo/.git/hooks/pre-merge-commit.sample",
+   ".ms_upload_tmp/studio/.git/hooks/pre-merge-commit.sample",
+   "deployment/.git/hooks/pre-merge-commit.sample"
+  ],
+  "1374:2c642152299a94e05ea26eae11993b13": [
+   ".git/hooks/pre-push.sample",
+   ".ms_upload_tmp/repo/.git/hooks/pre-push.sample",
+   ".ms_upload_tmp/studio/.git/hooks/pre-push.sample",
+   "deployment/.git/hooks/pre-push.sample"
+  ],
+  "4898:56e45f2bcbc8226d2b4200f7c46371bf": [
+   ".git/hooks/pre-rebase.sample",
+   ".ms_upload_tmp/repo/.git/hooks/pre-rebase.sample",
+   ".ms_upload_tmp/studio/.git/hooks/pre-rebase.sample",
+   "deployment/.git/hooks/pre-rebase.sample"
+  ],
+  "544:2ad18ec82c20af7b5926ed9cea6aeedd": [
+   ".git/hooks/pre-receive.sample",
+   ".ms_upload_tmp/repo/.git/hooks/pre-receive.sample",
+   ".ms_upload_tmp/studio/.git/hooks/pre-receive.sample",
+   "deployment/.git/hooks/pre-receive.sample"
+  ],
+  "1492:2b5c047bdb474555e1787db32b2d2fc5": [
+   ".git/hooks/prepare-commit-msg.sample",
+   ".ms_upload_tmp/repo/.git/hooks/prepare-commit-msg.sample",
+   ".ms_upload_tmp/studio/.git/hooks/prepare-commit-msg.sample",
+   "deployment/.git/hooks/prepare-commit-msg.sample"
+  ],
+  "2783:c7ab00c7784efeadad3ae9b228d4b4db": [
+   ".git/hooks/push-to-checkout.sample",
+   ".ms_upload_tmp/repo/.git/hooks/push-to-checkout.sample",
+   ".ms_upload_tmp/studio/.git/hooks/push-to-checkout.sample",
+   "deployment/.git/hooks/push-to-checkout.sample"
+  ],
+  "2308:4d67df3a8d5c98cb8565c07e42be0b04": [
+   ".git/hooks/sendemail-validate.sample",
+   ".ms_upload_tmp/repo/.git/hooks/sendemail-validate.sample",
+   ".ms_upload_tmp/studio/.git/hooks/sendemail-validate.sample",
+   "deployment/.git/hooks/sendemail-validate.sample"
+  ],
+  "3650:647ae13c682f7827c22f5fc08a03674e": [
+   ".git/hooks/update.sample",
+   ".ms_upload_tmp/repo/.git/hooks/update.sample",
+   ".ms_upload_tmp/studio/.git/hooks/update.sample",
+   "deployment/.git/hooks/update.sample"
+  ],
+  "240:036208b4a1ab4a235d75c181e685e5a3": [
+   ".git/info/exclude",
+   ".ms_upload_tmp/repo/.git/info/exclude",
+   ".ms_upload_tmp/studio/.git/info/exclude",
+   "deployment/.git/info/exclude"
+  ],
+  "41:8cc13e64e8303729409b7174f06d17df": [
+   ".git/refs/heads/main",
+   ".git/refs/remotes/gitcode/main"
+  ],
+  "49:2846e454bb6014a46adb03b27262235d": [
+   ".ms_upload_tmp/.git/objects/04/b722316aa750347ec20a1397a820a93a19115e",
+   ".ms_upload_tmp/repo/.git/objects/04/b722316aa750347ec20a1397a820a93a19115e"
+  ],
+  "434:ff96c6630bdc361c3ecce05c9e24dd31": [
+   ".ms_upload_tmp/.git/objects/05/f75667083ba3a60e8fa2e4f62afeb2fc65df08",
+   ".ms_upload_tmp/repo/.git/objects/05/f75667083ba3a60e8fa2e4f62afeb2fc65df08"
+  ],
+  "237:a0078c0821f63e7242f737108560d444": [
+   ".ms_upload_tmp/.git/objects/16/38e05dba09a2e20dbc3bb81152a45978147494",
+   ".ms_upload_tmp/repo/.git/objects/16/38e05dba09a2e20dbc3bb81152a45978147494"
+  ],
+  "59:28f247826891ee8fbc419ff9edcf7c52": [
+   ".ms_upload_tmp/.git/objects/23/e38d1ec9eed716eefef31b5bc8d7c6daa992a9",
+   "deployment/.git/objects/23/e38d1ec9eed716eefef31b5bc8d7c6daa992a9"
+  ],
+  "237355:ecd7361c9ef5a0b083a9e3e5862b713e": [
+   ".ms_upload_tmp/.git/objects/32/7401998c676bd2d7c625039113b0577ea49fe7",
+   ".ms_upload_tmp/repo/.git/objects/32/7401998c676bd2d7c625039113b0577ea49fe7"
+  ],
+  "192:6b38e0969467485ddea5e6b3c075745a": [
+   ".ms_upload_tmp/.git/objects/42/60639e5951ae3ca0010bc489e5133c1b2f6523",
+   ".ms_upload_tmp/repo/.git/objects/42/60639e5951ae3ca0010bc489e5133c1b2f6523"
+  ],
+  "290:5da32eeae77d4c7bd6c33f3875a97483": [
+   ".ms_upload_tmp/.git/objects/53/d7257ace88cda1144353e6bbdd2fe8dba8b9a5",
+   "deployment/.git/objects/53/d7257ace88cda1144353e6bbdd2fe8dba8b9a5"
+  ],
+  "127:2a828952fd81b8f7ff2f4db0a912b3d4": [
+   ".ms_upload_tmp/.git/objects/59/bf3daecd5cc041f93fbe5b27c8546313ed21e1",
+   ".ms_upload_tmp/repo/.git/objects/59/bf3daecd5cc041f93fbe5b27c8546313ed21e1"
+  ],
+  "125:2c0f2d22d99b75a7423b0c388839db3a": [
+   ".ms_upload_tmp/.git/objects/a5/c503385537e139005ec63a343439015e5e4100",
+   ".ms_upload_tmp/repo/.git/objects/a5/c503385537e139005ec63a343439015e5e4100"
+  ],
+  "195:8d59facdcd82d1519c524bf6be23f058": [
+   ".ms_upload_tmp/.git/objects/b8/54d0a784000b40cc3f49f878b827589016ebce",
+   ".ms_upload_tmp/repo/.git/objects/b8/54d0a784000b40cc3f49f878b827589016ebce"
+  ],
+  "128:34504ddaaeab4678f4f6e41d17ab6913": [
+   ".ms_upload_tmp/.git/objects/e1/55a1f2e9bc257fe865fd74d4a3a132f018ad5d",
+   ".ms_upload_tmp/repo/.git/objects/e1/55a1f2e9bc257fe865fd74d4a3a132f018ad5d"
+  ],
+  "347:84622fa0ab7aaef1240e0a53c8778332": [
+   ".ms_upload_tmp/.git/objects/f0/a9995a40bada6fce967e0c8b261b1ca4883c13",
+   ".ms_upload_tmp/repo/.git/objects/f0/a9995a40bada6fce967e0c8b261b1ca4883c13"
+  ],
+  "911:1152988e871eb94b609b45bdba8a0a38": [
+   ".ms_upload_tmp/multi_label_model/config.json",
+   ".ms_upload_tmp/repo/multi_label_model/config.json",
+   "exp04_多标签归因/multi_label_model/config.json",
+   "multi_label_model/config.json",
+   "v2/model_thesis_multilabel/config.json"
+  ],
+  "175:2bb1de86f222236e84e2c9e21b624ca1": [
+   ".ms_upload_tmp/multi_label_model/issue_labels.json",
+   ".ms_upload_tmp/repo/multi_label_model/issue_labels.json",
+   "_coldstart_test/multi_label_model/issue_labels.json",
+   "exp04_多标签归因/multi_label_model/issue_labels.json",
+   "multi_label_model/issue_labels.json"
+  ],
+  "267841796:01ba03213e6718df8472b37f6bc95d57": [
+   ".ms_upload_tmp/multi_label_model/model.safetensors",
+   ".ms_upload_tmp/repo/.git/lfs/objects/d0/3f/d03feb57718080a5803632ebe3ef78a3a8156d323d9594ce0709a8a000b4b4a1",
+   ".ms_upload_tmp/repo/multi_label_model/model.safetensors",
+   "exp04_多标签归因/multi_label_model/model.safetensors",
+   "multi_label_model/model.safetensors"
+  ],
+  "711649:6d4c2fcdb7d03e4b9677902771c6415f": [
+   ".ms_upload_tmp/multi_label_model/tokenizer.json",
+   ".ms_upload_tmp/repo/multi_label_model/tokenizer.json",
+   ".ms_upload_tmp/repo/sound_model/tokenizer.json",
+   ".ms_upload_tmp/sound_model/tokenizer.json",
+   "_coldstart_test/multi_label_model/tokenizer.json",
+   "exp04_多标签归因/multi_label_model/tokenizer.json",
+   "exp06_最终二分类模型/sound_model/tokenizer.json",
+   "multi_label_model/tokenizer.json",
+   "v2/model_maxlen128/tokenizer.json",
+   "v2/model_v1_archive/tokenizer.json"
+  ],
+  "399:0d3da2cd54299fa37c1f089ce07c3687": [
+   ".ms_upload_tmp/multi_label_model/tokenizer_config.json",
+   ".ms_upload_tmp/repo/multi_label_model/tokenizer_config.json",
+   ".ms_upload_tmp/repo/sound_model/tokenizer_config.json",
+   ".ms_upload_tmp/sound_model/tokenizer_config.json",
+   "exp04_多标签归因/multi_label_model/tokenizer_config.json",
+   "exp06_最终二分类模型/sound_model/tokenizer_config.json",
+   "multi_label_model/tokenizer_config.json",
+   "v2/model_thesis_base/tokenizer_config.json",
+   "v2/model_thesis_hard/tokenizer_config.json",
+   "v2/model_thesis_multilabel/tokenizer_config.json",
+   "v2/model_transfer_hp/tokenizer_config.json",
+   "v2/model_transfer_scratch100/tokenizer_config.json",
+   "v2/model_transfer_scratch300/tokenizer_config.json",
+   "v2/model_transfer_scratch600/tokenizer_config.json",
+   "v2/model_v1_archive/tokenizer_config.json"
+  ],
+  "23:4cf2d64e44205fe628ddd534e1151b58": [
+   ".ms_upload_tmp/repo/.git/HEAD",
+   ".ms_upload_tmp/studio/.git/HEAD",
+   "deployment/.git/HEAD"
+  ],
+  "267832560:9f8392f5477ae731b28a87b6714438db": [
+   ".ms_upload_tmp/repo/.git/lfs/objects/40/5d/405d0a3f823d2c239257fb10b7859a1daef516c1b699ea30ed5136165efe09ce",
+   ".ms_upload_tmp/repo/sound_model/model.safetensors",
+   ".ms_upload_tmp/sound_model/model.safetensors",
+   "exp06_最终二分类模型/sound_model/model.safetensors",
+   "v2/model_v1_archive/model.safetensors"
+  ],
+  "415:a0c32e28b7dd11d1a7710b44a524d28e": [
+   ".ms_upload_tmp/repo/.git/logs/HEAD",
+   ".ms_upload_tmp/repo/.git/logs/refs/heads/master"
+  ],
+  "41:ff81333a3fb24422dd46e23f25e320d9": [
+   ".ms_upload_tmp/repo/.git/refs/heads/master",
+   ".ms_upload_tmp/repo/.git/refs/remotes/origin/master"
+  ],
+  "32:73a00957034783b7b5c8294c54cd3e12": [
+   ".ms_upload_tmp/repo/.git/refs/remotes/origin/HEAD",
+   ".ms_upload_tmp/studio/.git/refs/remotes/origin/HEAD"
+  ],
+  "668:43fcf2318bb93c690088040906daec41": [
+   ".ms_upload_tmp/repo/sound_model/config.json",
+   ".ms_upload_tmp/sound_model/config.json",
+   "exp06_最终二分类模型/sound_model/config.json",
+   "sound_model/config.json",
+   "v2/model_disc/config.json",
+   "v2/model_inscope/config.json",
+   "v2/model_inscope_b/config.json",
+   "v2/model_maxlen128/config.json",
+   "v2/model_maxlen256/config.json",
+   "v2/model_maxlen512/config.json",
+   "v2/model_thesis_base/config.json",
+   "v2/model_thesis_hard/config.json",
+   "v2/model_transfer_few100/config.json",
+   "v2/model_transfer_few300/config.json",
+   "v2/model_transfer_few600/config.json",
+   "v2/model_transfer_hp/config.json",
+   "v2/model_transfer_scratch100/config.json",
+   "v2/model_transfer_scratch300/config.json",
+   "v2/model_transfer_scratch600/config.json",
+   "v2/model_v1_archive/config.json",
+   "v2/model_v2_archive/config.json",
+   "v2/model_v5_sound/config.json",
+   "v2/model_xcat_speaker/config.json"
+  ],
+  "33:8633d37ec485d4618348cf7d92ef2c44": [
+   ".ms_upload_tmp/repo/sound_model/threshold.json",
+   ".ms_upload_tmp/sound_model/threshold.json",
+   "_coldstart_test/sound_model/threshold.json",
+   "exp06_最终二分类模型/sound_model/threshold.json",
+   "sound_model/threshold.json",
+   "v2/model_v1_archive/threshold.json",
+   "v2/model_v2_archive/threshold.json"
+  ],
+  "2121:4dff6ebca3c13bc10f1e8db52fc4d50b": [
+   ".ms_upload_tmp/studio/.gitattributes",
+   "_coldstart_test/deployment/.gitattributes",
+   "deployment/.gitattributes"
+  ],
+  "161:cc20086f86645c11459b9ee8c876db59": [
+   ".ms_upload_tmp/studio/config.json",
+   "_coldstart_test/deployment/config.json",
+   "deployment/config.json"
+  ],
+  "756:39024ae0922c6a838b9815639fb0e602": [
+   ".ms_upload_tmp/studio/README_Space.md",
+   "_coldstart_test/deployment/README_Space.md",
+   "deployment/README_Space.md"
+  ],
+  "8539:c3da747547a1fe6fb8e6087eda13908d": [
+   ".ms_upload_tmp/studio/report_builder.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/report_builder.py"
+  ],
+  "547:814804dd4cf46383fbdd995ca6032ad9": [
+   ".ms_upload_tmp/studio/requirements.txt",
+   "_coldstart_test/deployment/requirements.txt",
+   "deployment/requirements.txt"
+  ],
+  "916:fe59a2a207c10f37c892ef7a7605cd63": [
+   ".ms_upload_tmp/studio/text_utils.py",
+   "_coldstart_test/deployment/text_utils.py",
+   "deployment/text_utils.py",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/text_utils.py"
+  ],
+  "41:552689d245c010499df89d32c5328967": [
+   ".ms_upload_tmp/studio/.git/ORIG_HEAD",
+   ".ms_upload_tmp/studio/.git/refs/remotes/origin/master"
+  ],
+  "41:b5d99999048a3977ac3305c077b50fbb": [
+   ".ms_upload_tmp/studio/.git/shallow",
+   "deployment/.git/refs/heads/master",
+   "deployment/.git/refs/remotes/origin/master"
+  ],
+  "14312:84ac6678bd35bd5050b6d15047ff29b7": [
+   ".ms_upload_tmp/studio/__pycache__/app.cpython-312.pyc",
+   "deployment/__pycache__/app.cpython-312.pyc"
+  ],
+  "12483:501dbc98cbf94a142d36e07ae21384c4": [
+   "_coldstart_test/deployment/app.py",
+   "deployment/app.py"
+  ],
+  "1448:44dfd816731146955d1a8b1c1dda6f6d": [
+   "_coldstart_test/deployment/README.md",
+   "deployment/README.md"
+  ],
+  "10422:9c55998cd290209512d4310e19e68e29": [
+   "_coldstart_test/deployment/report_builder.py",
+   "deployment/report_builder.py"
+  ],
+  "3585:a8bae7bbf63b305ac31c61e30c65166c": [
+   "docs/dataset_audit.md",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/docs/dataset_audit.md"
+  ],
+  "2896:c6525f6ce3a5bae86956324bc4b115df": [
+   "docs/drift_plan.md",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/docs/drift_plan.md"
+  ],
+  "22123:4fd28f12339a60adb841c0fccefee0d5": [
+   "docs/project_full_record.md",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/docs/project_full_record.md"
+  ],
+  "822:9b7f60da68f884b9f93bc0b3e0629ab7": [
+   "docs/year_split_output.txt",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/docs/year_split_output.txt"
+  ],
+  "447397:4305f4fe087b5854a17ed2d4c547699d": [
+   "docs/gold_set/answer_sheet.md.bak-20261002-164234",
+   "docs/gold_set/answer_sheet.md.bak-20261002-164244",
+   "docs/gold_set/answer_sheet.md.bak-20261002-164300"
+  ],
+  "411346:9657fa7459b097620ee912d063ab0ae9": [
+   "docs/gold_set/assisted_worksheet.csv.bak-20261002-164234",
+   "docs/gold_set/assisted_worksheet.csv.bak-20261002-164244",
+   "docs/gold_set/assisted_worksheet.csv.bak-20261002-164300"
+  ],
+  "450418:79b5056307cacb599103f695763f9283": [
+   "docs/gold_set/review_notes.md",
+   "docs/gold_set/review_notes.md.bak-20261002-164234",
+   "docs/gold_set/review_notes.md.bak-20261002-164244",
+   "docs/gold_set/review_notes.md.bak-20261002-164300"
+  ],
+  "267832560:376ac902f458b8c7f10a8811ea2526a1": [
+   "sound_model/model.safetensors",
+   "v2/model_disc/model.safetensors"
+  ],
+  "711649:e7e7b59cb721729a60d08a6d7d25787c": [
+   "_coldstart_test/sound_model/tokenizer.json",
+   "sound_model/tokenizer.json",
+   "v2/model_disc/tokenizer.json",
+   "v2/model_inscope/tokenizer.json",
+   "v2/model_inscope_b/tokenizer.json",
+   "v2/model_maxlen256/tokenizer.json",
+   "v2/model_thesis_base/tokenizer.json",
+   "v2/model_thesis_hard/tokenizer.json",
+   "v2/model_thesis_multilabel/tokenizer.json",
+   "v2/model_transfer_few100/tokenizer.json",
+   "v2/model_transfer_few300/tokenizer.json",
+   "v2/model_transfer_few600/tokenizer.json",
+   "v2/model_transfer_hp/tokenizer.json",
+   "v2/model_transfer_scratch100/tokenizer.json",
+   "v2/model_transfer_scratch300/tokenizer.json",
+   "v2/model_transfer_scratch600/tokenizer.json",
+   "v2/model_v2_archive/tokenizer.json",
+   "v2/model_v5_sound/tokenizer.json",
+   "v2/model_xcat_speaker/tokenizer.json"
+  ],
+  "597:e491cad4f523f6224a7220bfae37ac5c": [
+   "sound_model/tokenizer_config.json",
+   "v2/model_disc/tokenizer_config.json",
+   "v2/model_inscope/tokenizer_config.json",
+   "v2/model_inscope_b/tokenizer_config.json",
+   "v2/model_maxlen128/tokenizer_config.json",
+   "v2/model_maxlen256/tokenizer_config.json",
+   "v2/model_maxlen512/tokenizer_config.json",
+   "v2/model_scope/tokenizer_config.json",
+   "v2/model_types/tokenizer_config.json",
+   "v2/model_v2_archive/tokenizer_config.json",
+   "v2/model_v5_sound/tokenizer_config.json",
+   "v2/model_xcat_speaker/tokenizer_config.json"
+  ],
+  "395490:dede1183ac7d106b4f37ac46a73e23e0": [
+   "v2/cv_m_oof.json",
+   "v2/cv_mhard_oof.json"
+  ],
+  "180:34a84135d6db22ce601ab504c2bbd968": [
+   "v2/cv_m_summary.json",
+   "v2/cv_mhard_summary.json"
+  ],
+  "267832560:c85f013f4c9be2339863a450c03a5603": [
+   "v2/model_maxlen256/model.safetensors",
+   "v2/model_v2_archive/model.safetensors"
+  ],
+  "711649:fdb5de066e08f27de5cb1338b67c7304": [
+   "v2/model_scope/tokenizer.json",
+   "v2/model_types/tokenizer.json"
+  ],
+  "597:b4f4f5d8e243c380bdc328d830a25b51": [
+   "v2/model_transfer_few100/tokenizer_config.json",
+   "v2/model_transfer_few300/tokenizer_config.json",
+   "v2/model_transfer_few600/tokenizer_config.json"
+  ],
+  "3483:c4574ea989eb305eacc10932a3a1fff5": [
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_Demo/MODEL_CARD.md",
+   "更新世界的锋芒_SoundInsight_复赛作品/更新世界的锋芒_SoundInsight_其他材料/MODEL_CARD.md"
+  ]
+ }
+}

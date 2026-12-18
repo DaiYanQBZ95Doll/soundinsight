@@ -1,0 +1,15 @@
+{
+  "positives": 655,
+  "by_scope": {
+    "unclear": 42,
+    "headphone": 134,
+    "earbud": 119,
+    "non_audio": 71,
+    "other_audio": 74,
+    "speaker": 148,
+    "headset": 36,
+    "soundbar": 13,
+    "cable": 18
+  },
+  "adjacent_audio": 235
+}
